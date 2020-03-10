@@ -3,7 +3,7 @@
 TBWS Chemical Corporation <br>
 3781 Okanogan Lane NE <br>
 Seattle, WA 98195-1750 <br>
-<div style="text-align: right"> March 18, 2020 </div> 
+<div class="align-right"> March 18, 2020 </div> 
 <br>
 Dear Dr. Curtis,
 <br>
