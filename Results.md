@@ -11,7 +11,7 @@ These must include temperature, pressure, phase, total mass flow rate, total mol
 4.3.1 Revenue (Aubrey) <br>
 4.3.2 Raw Material Cost (Aubrey) <br>
 4.3.3 Utilities (Wylie) <br>
-4.3.4 Personnel and Equipment Costs (Aubrey) <br>
+4.3.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
 
 4.4 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment. <br>
 
