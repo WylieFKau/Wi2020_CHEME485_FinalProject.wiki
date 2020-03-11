@@ -5,7 +5,7 @@
 
 **PFD**
 
-![]('PFD/PFD for CHEME485 Final Project.jpeg')
+![](FR_components/PFD_for_CHEME485_Final_Project.jpeg)
 
 * Is the PFD included? Is it complete? Is there a stream table that is complete and well-formatted?
 * Does the PFD include controls and important process conditions?
