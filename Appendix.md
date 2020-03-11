@@ -2,5 +2,10 @@ This section contains your detailed calculations, computer programs, etc. A spec
 
 # A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
+$/GJ: ![f1]
+
+
+[f1]: https://render.githubusercontent.com/render/math?math=
+
 # A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
 
