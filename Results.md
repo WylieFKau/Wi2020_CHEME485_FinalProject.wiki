@@ -1,42 +1,15 @@
-# Process
-**Design**
-* Does the design meet the given design specifications?
-* Does the design include all important sections (feed preparation, reaction, separations, recycle, environmental controls, etc)?
+4.1 Catalytic Bed Reactor Optimization
 
-**PFD**
+The reaction rates for each of the 5 reactions present in the process are shown in Figure 4.1:
 
-![](Wi2020_CHEME485_FinalProject/FR_components/PFD_for_CHEME485_Final_Project.jpeg)
+![](PR_components/Figures/ReactionRates.png)
 
-* Is the PFD included? Is it complete? Is there a stream table that is complete and well-formatted?
-* Does the PFD include controls and important process conditions?
-* Does the design include utilities?
+<div align="center">Figure 4.1. The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene. </div>
 
-**Design and Process Conditions**
-* Is there an equipment table included? When I check design heuristics, do they roughly correspond to those presented in equipment table? When there are deviations from common heuristics, are these justified?
+where reaction 1 is the conversion of o-xylene (OXY) to phthalic anhydride (PA), the desired product, reaction 4 is the conversion of o-xylene to maleic anhydride (MA), a side-product, and reactions 2, 3, and 5 are combustion reactions of PA, OXY, and MA, respectively.
 
-# Simulation
+The reactions were reorganized to find the rates of appearance of every component of the system. The rates of appearance represent the change in component flow rate with mass of catalyst in the reactor. A Python script was used to solve the set of ODE's comprising these rates using a basis of 1000kmol/hr total inlet flow rate and select initial mole fractions indicative of the problem statement:
 
-**Thermodynamics**
-* Which thermodynamics package was selected? Was it justified? Are there any concerns about the chosen thermodynamics package?
-* Were there any chemicals used in the simulation that didn’t have properties available in any defaults databases? How were these properties found?
-* Were reaction rates specified for reactions and backed up with literature?
+![](PR_components/Figures/ODEsolve.PNG)
 
-**Simulation**
-* Does the simulation converge?
-* Were there any “cheat”s introduced in order to achieve convergence? Were these explained and justified?
-* Do the simulation results match those shown in the PFD?
-* Were there any non-traditional elements in the simulation e.g. solids handling or batch 
-
-# Economics
-**Capital Costs**
-* Are capital costs complete? Is the CAPCOST sheet included?
-* Are there any obvious errors?
-* When I spot check capital costs calculations, are they accurate?
-
-**Manufacturing Costs**
-* Are manufacturing costs complete? Are the manufacturing cost calculations included and well-annotated?
-* Are there any obvious errors?
-* How are raw materials and product costs evaluated?
-
-**Profitability Analysis**
-* What metrics were used to evaluate profitability? Are calculations included?
+The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the process above was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst.
