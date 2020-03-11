@@ -2,8 +2,7 @@ This section contains your detailed calculations, computer programs, etc. A spec
 
 # A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
-$/GJ: ![f1]
-
+$/GJ: ![](PFD/PFD_v3.
 
 [f1]: https://render.githubusercontent.com/render/math?math=
 
