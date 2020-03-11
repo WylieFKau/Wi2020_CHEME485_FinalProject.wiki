@@ -13,3 +13,5 @@ The reactions were reorganized to find the rates of appearance of every componen
 ![](PR_components/Figures/ODEsolve.PNG)
 
 The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the process above was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst.
+
+![](https://user-images.githubusercontent.com/32883685/76464983-216f9000-63a3-11ea-9f9d-e079898079d7.jpeg)
