@@ -1,22 +1,31 @@
-4.1 Labeled and dated process flow diagram (PFD). (Evan) 
+# 4.1 Labeled and dated process flow diagram (PFD). (Evan) 
 
 ![](https://user-images.githubusercontent.com/32883685/76464983-216f9000-63a3-11ea-9f9d-e079898079d7.jpeg)
 
-4.2 Stream flow tables. (Evan) <br>
+# 4.2 Stream flow tables. (Evan) <br>
 
 These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream. <br>
 
-4.3 Manufacturing cost summary. 
+# 4.3 Manufacturing cost summary. 
+## 4.3.1 Revenue (Aubrey) <br>
+## 4.3.2 Raw Material Cost (Aubrey) <br>
+## 4.3.3 Itemized Utilities <br>
 
-4.3.1 Revenue (Aubrey) <br>
-4.3.2 Raw Material Cost (Aubrey) <br>
-4.3.3 Utilities (Wylie) <br>
-4.3.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
+**Table 4.3.3-A Itemized Utilities for Process Components** <br>
 
-4.4 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment. <br>
+<img width="870" alt="Screen Shot 2020-03-11 at 6 39 19 PM" src="https://user-images.githubusercontent.com/58531398/76479011-a10f5600-63c7-11ea-8556-1712c4d3772c.png"> <br>
+
+Table 4.3.3-A above displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. There are several important assumptions to note:
+* H-701 is fed the O-xylene released in purge stream 6. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency. 
+* All steam utilities are produced by cooling the HiTec Molten salt used in reactor cooling.
+* For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix 
+
+## 4.3.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
+
+## 4.4 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment. <br>
 
 Grassroots cost from CAPCOST (Aubrey)
 
-4.5 Equipment summary. A listing of equipment to be purchased and installed, with specifications required. This could be combined with 4. if not too long. (Natasha) <br>
+## 4.5 Equipment summary. A listing of equipment to be purchased and installed, with specifications required. This could be combined with 4. if not too long. (Natasha) <br>
 
 
