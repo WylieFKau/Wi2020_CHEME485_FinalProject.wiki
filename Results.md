@@ -4,7 +4,7 @@ The process flow diagram (PFD) is displayed in Figure 4.1-A below.
 
 ![PFD](https://user-images.githubusercontent.com/32883685/76558462-96ea6780-645a-11ea-844c-b43d590fd193.png)
 ![Stream_Tables](https://user-images.githubusercontent.com/32883685/76558492-a2d62980-645a-11ea-9b5a-23eae9f1b25a.PNG)
-<div align="center">Figure 4.1-A The entire process from o-xylene and air feed to phthalic anhydride and maleic anhydride process is detailed. The PFD includes all equipment, controls and raw materials necessary, as well as a detailed tabulation of each stream. </div>
+<div align="center">Figure 4.1-A The entire process from o-xylene and air feed to phthalic anhydride and maleic anhydride process is detailed. The PFD includes all equipment, controls and raw materials necessary, as well as a detailed tabulation of each stream. </div> <br>
 
 The process can be split into 5 sections: feed preparation, reaction, separations, recycle, and environmental controls.
 
@@ -33,9 +33,11 @@ The output stream from the reactor is fed directly into a set of three condenser
 CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701.
 <br>
 <br>
-The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams:
-<div align="center">Stream 13 - 20,000 metric tons per year of 95% pure maleic anhydride</div> <br>
-<div align="center">Stream 14 - 120,000 metric tons per year of 99% pure phthalic anhydride</div> <br>
+The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams: <br>
+<div align="center">Stream 13 - 20,000 metric tons per year of 95% pure maleic anhydride</div>
+<div align="center">Stream 14 - 120,000 metric tons per year of 99% pure phthalic anhydride</div> <br> <br>
+
+4.1.4 Recycle
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
