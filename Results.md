@@ -55,6 +55,7 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 
 ## 4.2.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
 
+![EAOC](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC.jpg)
 ## 4.3 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). This should be itemized by piece of equipment. <br>
 
 Grassroots cost from CAPCOST (Aubrey)
