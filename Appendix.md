@@ -52,5 +52,9 @@ Heat of Fusion for relevant organics, from *NIST*:
 * Maleic anhydride: 0.0135 GJ/kmol
 * O-xylene: 0.0136 GJ/kmol
 
-
+Specific Heat of Non-condensibles, from *NIST*:
+* H2O: 74.5 kJ/(kmol*K)
+* N2: 1 kJ/(kmol*K)
+* CO2: 1 kJ/(kmol*K)
+* O2: 1 kJ(kmol*K)
 
