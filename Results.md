@@ -29,8 +29,11 @@ The output stream from the reactor is fed directly into a set of three condenser
 2. Next, a high temperature oil is used to melt the solid deposit
 3. After melting, the condenser waits on standby until the gas is once more rerouted to it for desublimation.
 <br>
+CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701.
 <br>
-CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701
+<br>
+The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams:
+
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
