@@ -22,10 +22,20 @@ Reactor Temperature: 400 C.
 High temperature [400 C] Total Heat: 651.28 kJ/kg <br>
 Low temperature [160 C] Total Heat: 279.12 kJ/kg <br>
 Cooling ability in Low-High temperature transition: 0.00037216 GJ/kg <br>
+Cooling duty required by reactor (from simulation): 345.5555556 GJ/hr, 2764444.44 GJ/yr  <br>
 
 Price of HiTec: $1.40/kg (Price originally $0.93 in 2008 at time of source publication, scaled by CEPCI to present day value).
 
 *Assume that the HiTec salt circulates through the system, is heated and cooled, 4 times per hour. Assume that the HiTec must be replaced twice per year due to fouling, contamination, degradation of the material.*
 
-Mass of HiTec Required in loop:
+Mass of HiTec Required in loop:<br>
+<img src="https://latex.codecogs.com/gif.latex?\frac{345.56\frac{GJ}{hr}}{372.16\frac{kJ}{kg}}*\frac{1hr}{4&space;circulations}&space;=&space;232128.4&space;kg" title="\frac{345.56\frac{GJ}{hr}}{372.16\frac{kJ}{kg}}*\frac{1hr}{4 circulations} = 232128.4 kg" /><br>
+
+Material cost of HiTec per Year:<br>
+<img src="https://latex.codecogs.com/gif.latex?232128.4&space;kg&space;*&space;2&space;\frac{replacements}{yr}*0.93&space;\frac{\$}{kg}&space;=&space;647745.52&space;\frac{\$}{yr}" title="232128.4 kg * 2 \frac{replacements}{yr}*0.93 \frac{\$}{kg} = 647,745.52 \frac{\$}{yr}" /> <br>
+
+Cost per GJ:<br>
+
+<img src="https://latex.codecogs.com/gif.latex?\frac{647745.52&space;\frac{\$}{yr}}{2764444.44&space;\frac{GJ}{yr}}&space;=&space;0.23&space;\frac{\$}{GJ}" title="\frac{647745.52 \frac{\$}{yr}}{2764444.44 \frac{GJ}{yr}} = 0.23 \frac{\$}{GJ}" /><br>
+
 
