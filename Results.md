@@ -60,7 +60,7 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 
 ## 4.2.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
 
-The equivilent annual operating costs per unit in the plant are shown below in Table 4.2.4-A. The yearly operating costs for each piece of equipment are based on the itemized utilities. This assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years). <br>
+The equivilent annual operating costs per unit in the plant are shown below in Table 4.2.4-A. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
 
 **Table 4.2.4-A Equivilent Annual Operating Costs per Unit** <br>
 
