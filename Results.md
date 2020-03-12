@@ -18,7 +18,9 @@ These must include temperature, pressure, phase, total mass flow rate, total mol
 Table 4.3.3-A above displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. There are several important assumptions to note:
 * H-701 is fed the O-xylene released in purge stream 6. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency. 
 * All steam utilities are produced by cooling the HiTec Molten salt used in reactor cooling.
-* For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix 
+* For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix A.1 and A.2.
+* The $/GJ for the cooling utility of the specialized condenser can be estimated as 3 times the cost of cooling water required to meet the same energy requirements, as per project specifications.
+* For details in calculating cooling duty required by the specialized condenser (E-702a/b/c) for desublimation and subsequent melting, see Appendix A.3. 
 
 ## 4.3.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
 
