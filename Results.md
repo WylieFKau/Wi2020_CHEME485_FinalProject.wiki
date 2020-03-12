@@ -40,7 +40,7 @@ The organic stream is heated in E-703, a heat exchanger using medium pressure st
 200,000 tons per year of o-xylene is recycled (Stream 17) instead of being disposed of. The 5% purge is completely combusted in fired heater H-701. The dirty air stream (Stream 8) is treated as a waste stream instead of being released into the environment. <br> <br>
 Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperature. 
 
-# 4.2 Manufacturing cost summary. 
+# 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue (Aubrey) <br>
 ## 4.2.2 Raw Material Cost (Aubrey) <br>
 ## 4.2.3 Itemized Utilities <br>
