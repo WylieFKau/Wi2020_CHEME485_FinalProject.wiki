@@ -74,7 +74,7 @@ Grassroots cost from CAPCOST (Aubrey)
 
 # 4.4 Equipment summary <br>
 
-## Compressors and Drivers
+## 4.4.1 Compressors and Drivers
 **C-701** <br>
 Carbon steel <br>
 W = 7120 kW <br>
@@ -86,7 +86,7 @@ Electric/explosion proof <br>
 W = 7120 kW
 1 spare <br>
 
-## Heat Exchangers
+## 4.4.2 Heat Exchangers
 **E-701** <br>
 Carbon steel <br>
 A = 287.7 m2 <br>
@@ -135,7 +135,7 @@ Process fluid in shell, boiling feed water in tubes <br>
 Floating head <br>
 Q = 1,995 MJ/h <br>
 
-## Fired Heaters
+## 4.4.3 Fired Heaters
 **H-701** <br>
 Fired heater-refractory-lined, stainless-steel tubes <br>
 Design Pressure = 1 barg <br>
@@ -154,7 +154,7 @@ Design Pressure = 1 barg <br>
 Q = 1.2 MW <br>
 80% thermal efficiency <br>
 
-## Reactors
+## 4.4.4 Reactors
 **R-701** <br>
 316 stainless steel isothermal fluidized bed <br>
 Modeled as a plug flow reactor <br>
@@ -164,7 +164,7 @@ Void fraction = 0.5 <br>
 V = 125.7 m3<br>
 10 m tall, 4 m diameter <br>
 
-## Towers
+## 4.4.5 Towers
 **T-701** <br>
 Carbon steel <br>
 D = 0.9 m <br>
@@ -181,7 +181,7 @@ Feed on tray 12 <br>
 0.55-m tray spacing <br>
 Column height = 53.2 ft = 16.2 m <br>
 
-## Vessels
+## 4.4.6 Vessels
 **V-701** <br>
 Vertical <br>
 Carbon steel <br>
