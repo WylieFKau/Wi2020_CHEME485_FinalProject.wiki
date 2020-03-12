@@ -12,12 +12,22 @@ The process can be split into 5 sections: feed preparation, reaction, separation
 The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 1% carbon dioxide, and 21% oxygen, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
 <br>
 <br>
-A ratio controller is used to supply air such that the concentration of o-xylene never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
+A ratio controller is used to supply air such that the concentration of o-xylene after the addition of the recycle (4.1.4) never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
 <br>
 <br>
 4.1.2 Reaction
-
-The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at ##&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not shown in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process.
+<br>
+<br>
+The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at ##&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not pictured in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process. Additionally, a 1.5atm pressure drop is assumed along the length of the column to account for the friction inherent in a packed column.
+<br>
+<br>
+4.1.3 Separation
+<br>
+<br>
+The output stream from the reactor is fed directly into a set of three condensers. All three condensers are operating simultaneously, one in each of three modes: desublimation, melting, and standby. The condenser cycles through the three modes as such:
+1. During desublimation, a low temperature oil is used to selectively deposit the organic components of the gas stream in solid form on the heat transfer surface. When the heat transfer surface is completely covered by the solid buildup, the gas is rerouted to the condenser on standby.
+2. Next, a high temperature oil is used to melt the solid deposit
+3. After melting, the condenser waits on standby until the gas is once more rerouted to it for desublimation.
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
