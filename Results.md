@@ -8,7 +8,7 @@ The process flow diagram (PFD) is displayed in Figure 4.1-A below.
 
 The process can be split into 5 sections: feed preparation, reaction, separations, recycle, and environmental controls.
 
-4.1.1 Feed Preparation
+## 4.1.1 Feed Preparation
 
 The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 1% carbon dioxide, and 21% oxygen, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
 <br>
@@ -16,13 +16,13 @@ The feed to the process has two components: air and o-xylene. Air, assumed to be
 A ratio controller is used to supply air such that the concentration of o-xylene after the addition of the recycle (4.1.4) never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
 <br>
 <br>
-4.1.2 Reaction
+## 4.1.2 Reaction
 <br>
 <br>
 The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at ##&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not pictured in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process. Additionally, a 1.5atm pressure drop is assumed along the length of the column to account for the friction inherent in a packed column.
 <br>
 <br>
-4.1.3 Separation
+## 4.1.3 Separation
 <br>
 <br>
 The output stream from the reactor is fed directly into a set of three condensers. All three condensers are operating simultaneously, one in each of three modes: desublimation, melting, and standby. The condenser cycles through the three modes as such:
@@ -33,11 +33,14 @@ The output stream from the reactor is fed directly into a set of three condenser
 CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701.
 <br>
 <br>
-The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams: <br>
+The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams: <br> <br>
 <div align="center">Stream 13 - 20,000 metric tons per year of 95% pure maleic anhydride</div>
-<div align="center">Stream 14 - 120,000 metric tons per year of 99% pure phthalic anhydride</div> <br> <br>
+<div align="center">Stream 14 - 120,000 metric tons per year of 99% pure phthalic anhydride</div> <br>
 
-4.1.4 Recycle
+## 4.1.4 Recycle and Environmental Control
+
+200,000 tons per year of o-xylene is recycled (Stream 17) instead of being disposed of. The 5% purge is completely combusted in fired heater H-701. The dirty air stream (Stream 8) is treated as a waste stream instead of being released into the environment. <br> <br>
+Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperature. 
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
