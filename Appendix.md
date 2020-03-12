@@ -88,3 +88,5 @@ Heating Duty required for Melting the condensed solids
 **Net Heating Duty: 5.508308 GJ/hr**
 
 *Assume that the excess heat gained through cooling can be harnessed to offset all required heating duty. Transfer facilitated by a working fluid.*
+
+**E-702a/b/c Cooling Duty: 37 GJ/hr**
