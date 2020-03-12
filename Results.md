@@ -12,11 +12,12 @@ The process can be split into 5 sections: feed preparation, reaction, separation
 The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 1% carbon dioxide, and 21% oxygen, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
 <br>
 <br>
-A ratio controller is used to supply air such that the concentration of o-xylene never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. *Should this go in discussion?*
-
+A ratio controller is used to supply air such that the concentration of o-xylene never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
+<br>
+<br>
 4.1.2 Reaction
 
-The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. 
+The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at ##&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not shown in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process.
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
