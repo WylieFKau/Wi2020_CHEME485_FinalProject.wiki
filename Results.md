@@ -1,7 +1,7 @@
 # 4.1 Labeled and dated process flow diagram (PFD). (Evan) 
 
-![PFD_v3](https://user-images.githubusercontent.com/58531398/76545999-f5f2b100-6447-11ea-8611-3ce7ad20acae.png)
-
+![PFD](https://user-images.githubusercontent.com/32883685/76558462-96ea6780-645a-11ea-844c-b43d590fd193.png)
+![Stream_Tables](https://user-images.githubusercontent.com/32883685/76558492-a2d62980-645a-11ea-9b5a-23eae9f1b25a.PNG)
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
