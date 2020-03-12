@@ -2,7 +2,7 @@ This section contains your detailed calculations, computer programs, etc. A spec
 
 # A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
-Assume that BFW used for cooling is vaporized when brought into contact with the relevant heat transfer surface in the heat exchanger. Therefore, the only energy transfer is used for vaporization of the BFW. 
+*Assume that BFW used for cooling is vaporized when brought into contact with the relevant heat transfer surface in the heat exchanger. Therefore, the only energy transfer is used for vaporization of the BFW.* 
 
 From *Turton* BFW at 115 C costs $2.45/tonne. 
 From *NIST* water at 115 C has an enthalpy of vaporization of 40.65 kJ/mol.
@@ -37,5 +37,20 @@ Material cost of HiTec per Year:<br>
 Cost per GJ:<br>
 
 <img src="https://latex.codecogs.com/gif.latex?\frac{647745.52&space;\frac{\$}{yr}}{2764444.44&space;\frac{GJ}{yr}}&space;=&space;0.23&space;\frac{\$}{GJ}" title="\frac{647745.52 \frac{\$}{yr}}{2764444.44 \frac{GJ}{yr}} = 0.23 \frac{\$}{GJ}" /><br>
+
+# A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
+
+*Assume that the cooling duty is defined by the requirements of the desublimation of organic components and cooling of the gaseous non-organics in Stream 6 to the conditions of Stream 7. Assume that the heating duty required in melting the solid organics is dictated by the enthalpy of fusion for each component.*
+
+Heat of Sublimation for relevant organics, from *NIST*:
+* Phthalic anhydride: 0.09 GJ/kmol
+* Maleic anhydride: 0.08 GJ/kmol
+* O-xylene: 0.06 GJ/kmol
+
+Heat of Fusion for relevant organics, from *NIST*:
+* Phthalic anhydride: 0.023 GJ/kmol
+* Maleic anhydride: 0.0135 GJ/kmol
+* O-xylene: 0.0136 GJ/kmol
+
 
 
