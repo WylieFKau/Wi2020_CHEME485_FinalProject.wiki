@@ -2,9 +2,6 @@
 
 ![PFD_v3](https://user-images.githubusercontent.com/58531398/76545999-f5f2b100-6447-11ea-8611-3ce7ad20acae.png)
 
-# 4.2 Stream flow tables. (Evan) <br>
-
-These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream. <br>
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
