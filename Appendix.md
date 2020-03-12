@@ -2,9 +2,14 @@ This section contains your detailed calculations, computer programs, etc. A spec
 
 # A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
-$/GJ: ![](PFD/PFD_v3.
+Assume that BFW used for cooling is vaporized when brought into contact with the relevant heat transfer surface in the heat exchanger. Therefore, the only energy transfer is used for vaporization of the BFW. 
 
-[f1]: https://render.githubusercontent.com/render/math?math=
+From *Turton* BFW at 115 C costs $2.45/tonne. 
+From *NIST* water at 115 C has an enthalpy of vaporization of 40.65 kJ/mol.
+
+![f1]
+
+[f1]: <img src="https://latex.codecogs.com/gif.latex?BFW&space;\frac{\$}{GJ}&space;=&space;2.45&space;\frac{\$}{tonne}&space;/(40.65\frac{kJ}{mol}\div&space;18\frac{g}{mol}*1E-06\frac{GJ}{kJ}&space;*&space;1E06&space;\frac{g}{tonne})&space;=&space;1.08&space;\frac{\$}{GJ}" title="BFW \frac{\$}{GJ} = 2.45 \frac{\$}{tonne} /(40.65\frac{kJ}{mol}\div 18\frac{g}{mol}*1E-06\frac{GJ}{kJ} * 1E06 \frac{g}{tonne}) = 1.08 \frac{\$}{GJ}" />
 
 # A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
 
