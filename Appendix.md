@@ -58,3 +58,33 @@ Specific Heat of Non-condensibles, from *NIST*:
 * CO2: 1 kJ/(kmol*K)
 * O2: 1 kJ(kmol*K)
 
+Component Flowrates (Stream 6):
+* PA 91.68 kmol/hr
+* MA 61.8 kmol/hr
+* Oxy 188.63 kmol/hr
+* O2 0 kmol/hr
+* N2 2979.6 kmol/hr
+* H2O 536.404 kmol/hr
+* CO2 398.489 kmol/hr
+
+Cooling Duty Required for Desublimation:
+* PA -8.2512 GJ/hr
+* MA -4.944 GJ/hr
+* OXY -11.3178 GJ/hr
+
+Cooling Duty Required for Noncondensibles:
+* O2 0 GJ/hr
+* N2 -0.864084 GJ/hr
+* H2O -11.58900842 GJ/hr
+* CO2 -0.11556181 GJ/hr
+
+Heating Duty required for Melting the condensed solids		
+* PA 2.10864 GJ/hr
+* MA 0.8343 GJ/hr
+* OXY 2.565368 GJ/hr
+
+**Net Cooling Duty: -37.08165423 GJ/hr**
+	
+**Net Heating Duty: 5.508308 GJ/hr**
+
+*Assume that the excess heat gained through cooling can be harnessed to offset all required heating duty. Transfer facilitated by a working fluid.*
