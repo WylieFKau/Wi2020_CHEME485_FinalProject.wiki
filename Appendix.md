@@ -11,3 +11,21 @@ From *NIST* water at 115 C has an enthalpy of vaporization of 40.65 kJ/mol.
 
 # A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
 
+Thermodynamic and physical properties of HiTec from source [2].
+Price of HiTec from source [3].
+
+Freezing point of HiTec Molten salt: 142 C. <br>
+Reactor Temperature: 400 C. 
+
+*Assume that the high temperature is the Reactor Temperature and that the low temperature is 160 C, high enough above the freezing point to maintain fluid properties.* 
+
+High temperature [400 C] Total Heat: 651.28 kJ/kg <br>
+Low temperature [160 C] Total Heat: 279.12 kJ/kg <br>
+Cooling ability in Low-High temperature transition: 0.00037216 GJ/kg <br>
+
+Price of HiTec: $1.40/kg (Price originally $0.93 in 2008 at time of source publication, scaled by CEPCI to present day value).
+
+*Assume that the HiTec salt circulates through the system, is heated and cooled, 4 times per hour. Assume that the HiTec must be replaced twice per year due to fouling, contamination, degradation of the material.*
+
+Mass of HiTec Required in loop:
+
