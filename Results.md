@@ -1,7 +1,22 @@
-# 4.1 Labeled and dated process flow diagram (PFD). (Evan) 
+# 4.1 Process Flow Diagram
+
+The process flow diagram (PFD) is displayed in Figure 4.1-A below.
 
 ![PFD](https://user-images.githubusercontent.com/32883685/76558462-96ea6780-645a-11ea-844c-b43d590fd193.png)
 ![Stream_Tables](https://user-images.githubusercontent.com/32883685/76558492-a2d62980-645a-11ea-9b5a-23eae9f1b25a.PNG)
+
+The process can be split into 5 sections: feed preparation, reaction, separations, recycle, and environmental controls.
+
+4.1.1 Feed Preparation
+
+The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 1% carbon dioxide, and 21% oxygen, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
+<br>
+<br>
+A ratio controller is used to supply air such that the concentration of o-xylene never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. *Should this go in discussion?*
+
+4.1.2 Reaction
+
+The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. 
 
 # 4.2 Manufacturing cost summary. 
 ## 4.2.1 Revenue (Aubrey) <br>
@@ -16,10 +31,8 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 
  There are several important assumptions to note:
 * H-701 is fed the O-xylene released in purge stream 6. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency. 
-* All steam utilities are produced by cooling the HiTec Molten salt used in reactor cooling, as per project description.
-* For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix A.1 and A.2.
-* The $/GJ for the cooling utility of the specialized condenser can be estimated as 3 times the cost of cooling water required to meet the same energy requirements, as per project specifications.
-* For details in calculating cooling duty required by the specialized condenser (E-702a/b/c) for desublimation and subsequent melting, see Appendix A.3. 
+* All steam utilities are produced by cooling the HiTec Molten salt used in reactor cooling. For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix A.1 and A.2.
+* The $/GJ for the cooling utility of the specialized condenser can be estimated as 3 times the cost of cooling water required to meet the same energy requirements. For details in calculating cooling duty required by the specialized condenser (E-702a/b/c) for desublimation and subsequent melting, see Appendix A.3. 
 * Fired Heaters operate with a 80% thermal transfer efficiency.
 * Heat exchangers operate with a 90% thermal transfer efficiency between utility and process streams.
 
