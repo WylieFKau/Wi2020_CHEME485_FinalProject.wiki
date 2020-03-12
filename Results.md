@@ -67,14 +67,14 @@ The equivilent annual operating costs per unit in the plant are shown below in T
 ![EAOC](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC.jpg)
 
 
-## 4.3 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). Th
+# 4.3 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). Th
 is should be itemized by piece of equipment. <br>
 
 Grassroots cost from CAPCOST (Aubrey)
 
-## 4.4 Equipment summary <br>
+# 4.4 Equipment summary <br>
 
-**Compressors and Drivers** <br>
+## Compressors and Drivers
 **C-701** <br>
 Carbon steel <br>
 W = 7120 kW <br>
@@ -86,7 +86,7 @@ Electric/explosion proof <br>
 W = 7120 kW
 1 spare <br>
 
-**Heat Exchangers** <br>
+## Heat Exchangers
 **E-701** <br>
 Carbon steel <br>
 A = 287.7 m2 <br>
@@ -135,7 +135,7 @@ Process fluid in shell, boiling feed water in tubes <br>
 Floating head <br>
 Q = 1,995 MJ/h <br>
 
-**Fired Heaters** <br>
+## Fired Heaters
 **H-701** <br>
 Fired heater-refractory-lined, stainless-steel tubes <br>
 Design Pressure = 1 barg <br>
@@ -154,7 +154,7 @@ Design Pressure = 1 barg <br>
 Q = 1.2 MW <br>
 80% thermal efficiency <br>
 
-**Reactors** <br>
+## Reactors
 **R-701** <br>
 316 stainless steel isothermal fluidized bed <br>
 Modeled as a plug flow reactor <br>
@@ -164,7 +164,7 @@ Void fraction = 0.5 <br>
 V = 125.7 m3<br>
 10 m tall, 4 m diameter <br>
 
-**Towers** <br>
+## Towers
 **T-701** <br>
 Carbon steel <br>
 D = 0.9 m <br>
@@ -181,7 +181,7 @@ Feed on tray 12 <br>
 0.55-m tray spacing <br>
 Column height = 53.2 ft = 16.2 m <br>
 
-**Vessels** <br>
+## Vessels
 **V-701** <br>
 Vertical <br>
 Carbon steel <br>
