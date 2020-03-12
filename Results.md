@@ -1,7 +1,7 @@
 # 4.1 Labeled and dated process flow diagram (PFD). (Evan) 
 
 ![](https://user-images.githubusercontent.com/32883685/76464983-216f9000-63a3-11ea-9f9d-e079898079d7.jpeg)
-
+![PFD_v3](https://user-images.githubusercontent.com/58531398/76545999-f5f2b100-6447-11ea-8611-3ce7ad20acae.png)
 # 4.2 Stream flow tables. (Evan) <br>
 
 These must include temperature, pressure, phase, total mass flow rate, total molar flow rate, and component molar flow rates for each numbered stream. <br>
