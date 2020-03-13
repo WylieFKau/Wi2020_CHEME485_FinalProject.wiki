@@ -66,7 +66,7 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 * Fired Heaters operate with a 80% thermal transfer efficiency.
 * Heat exchangers operate with a 90% thermal transfer efficiency between utility and process streams.
 
-## 4.2.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
+## 4.2.4 Personnel and Equipment Costs <br>
 
 The required number of operators and the associated cost of operating labor are calculated below in Figure 4.2.4-A. The assumptions made in these calculations are summarized in the figure. Our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$782,848**.
 
