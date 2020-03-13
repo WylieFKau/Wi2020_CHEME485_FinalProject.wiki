@@ -60,6 +60,11 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 
 ## 4.2.4 Personnel and Equipment Costs (Aubrey + Natasha) <br>
 
+The required number of operators and the associated cost of operating labor are calculated below in Figure 4.2.4-A. The assumptions made in these calculations are summarized in the figure. Our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$782,848**.
+
+**Figure 4.2.4-A Calculations for Operating Labor** <br>
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/C_OLsummary.png)
+
 The equivalent annual operating costs per unit in the plant are shown below in Table 4.2.4-A. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
 
 **Table 4.2.4-A Equivalent Annual Operating Costs per Unit** <br>
@@ -67,10 +72,9 @@ The equivalent annual operating costs per unit in the plant are shown below in T
 ![EAOC](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC.jpg)
 
 
-# 4.3 Investment summary. The cost to build and install plant now (if appropriate to goals of the problem). Th
-is should be itemized by piece of equipment. <br>
+# 4.3 Investment Summary <br>
 
-Grassroots cost from CAPCOST (Aubrey)
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/GrassrootsCost.png)
 
 # 4.4 Equipment summary <br>
 
