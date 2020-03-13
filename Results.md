@@ -41,8 +41,16 @@ The organic stream is heated in E-703, a heat exchanger using medium pressure st
 Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperature. 
 
 # 4.2 Manufacturing cost summary
-## 4.2.1 Revenue (Aubrey) <br>
-## 4.2.2 Raw Material Cost (Aubrey) <br>
+## 4.2.1 Revenue <br>
+The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [citation], and the CEPCI values from 2007 and 2018. The total yearly revenue, shown below in Table 4.2.1, is **$198,883,241**. <br>
+
+**Table 4.2.1 Cost of Raw Materials and Yearly Revenue from Sales** <br>
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Revenue.png)
+
+## 4.2.2 Raw Material Cost <br>
+
+The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [citation], and the CEPCI values from 2007 and 2018. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$119,729,806**.
+
 ## 4.2.3 Itemized Utilities <br>
 
 Table 4.2.3-A below displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. Cooling duties are displayed as negative numbers in red, while heating duties are displayed as positive numbers in black. Duties for each unit are those simulated by Aspen and scaled by an efficiency for each unit type based on heat exchanger heuristics, except for E-702a/b/c.
