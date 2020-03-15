@@ -90,3 +90,6 @@ Heating Duty required for Melting the condensed solids
 *Assume that the excess heat gained through cooling can be harnessed to offset all required heating duty. Transfer facilitated by a working fluid.*
 
 **E-702a/b/c Cooling Duty: 37 GJ/hr**
+
+# A.4 - Calculation: Stream 6 Purge as H-701 Utility
+
