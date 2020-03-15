@@ -21,3 +21,10 @@ The reactions were reorganized to find the rates of appearance of every componen
 <br>
 
 The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the ODE analysis was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst. The maximum outlet flow rate of optimal temperature of 2.4 atm and 573.15K were determined.
+
+# Utility Selection and Allocation
+
+A considerable amount of thought went in to minimizing the operating costs for heating/cooling equipment that required a process stream. 
+
+First and foremost, it is necessary that our reactor remain at 400 C for isothermal operation to reach maximal conversion. All reactions present are extremely exothermic, with some side reactions of pure combustion as well and it is suggested by the project description to utilize HiTec, a molten salt heat transfer fluid, which can be utilized in a circulating loop to provide larger cooling abilities with less material (calculations regarding HiTec can be found in appendix . The molten salt must remain at high temperatures throughout the cooling/heating loop in order to remain in a fluid phase, but must be cooled after reaching 400 C, post heat exchange with the reactor. This results in a secondary cooling duty required to prep the high temperature salt for recirculation, which can be satisfied by heating a water stream to create high pressure steam without the required costs associated with directly producing steam. We have assumed that all steam utilities can be satisfied by recycling energy acquired in cooling the molten salt coolant. The heating duty required by E-701 and E-702 is less than 10% of the energy generated as high pressure steam in cooling the reactor.
+
