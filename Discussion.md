@@ -40,7 +40,7 @@ __Shortcuts__
 
 * A single "magic separator" unit was used, per project description, to separate the Dirty Air Stream from condensed organics. The project description specified that the VLE Separator unit was capable of separating 100% of the non-condensibles and 1% of the organics (O-xylene, Phthalic Acid, and Maleic Acid) from the liquid product stream. This exact a separation can only be simulated using a separator unit and specifying exact stream split fractions. 
 
-# Utility Selection and Allocation
+# 5.3 Utility Selection and Allocation
 
 A considerable amount of thought went in to minimizing the operating costs for heating/cooling equipment that required a process stream. 
 
@@ -49,4 +49,8 @@ First and foremost, it is necessary that our reactor remain at isothermal condit
 Second, we acknowledge we have several unique uses of fired heaters in our process. H-701, the fired heater responsible for prepping the process feed air, is listed as having no utility cost. To fuel H-701, we have decided to burn purge stream 16, which was a necessary inclusion for preventing the buildup of O-xylene in the system, even with a large recycle stream. Stream 6, which is a majority O-xylene, can be feed as a fuel to H-701 and combusted to more than cover the required heating duty (duty required by H-701 90% the available energy supplied in combustion of stream 16). In this way, we can offset profit losses in purging unused reactant by eliminating the utility cost associated with H-701. Details of this calculation can be found in appendix A.4. H-702 and H-703, are used as distillation column reboilers. While in most processes, distillation columns use heat exchangers with steam as an utility, fired heaters are appropriate in our case to reach the temperatures required to drive our heavy organics, Maleic Acid and Phthalic acid, to vaporize and drive the VLE separation occurring in T-701 and T-702. Streams 11 and 14 reflect this heating need, as both process streams are at temperatures above the temperature of high pressure steam and require a different heating mechanism. 
 
 The above justifies the active decisions to eliminate utility costs for H-701, E-701, and E-703, reflected in the Itemized Utilities. 
+
+# 5.4 Economic Analysis
+
+Many assumptions were made in order to perform the cash flow analysis of our process due to lack of specification in the problem statement. The main assumption involved the cost of land where the plant would be built. The default land value in CAPCOST was used for lack of more relevant costing information. However if we were to perform a more rigorous estimation, we would need information on the desired location of the plant, the zones in which it is allowed to build a plant, and the amount of land required. Additionally, the salvage value was estimated using the CAPCOST default of 10% of the fixed capital investment.
 
