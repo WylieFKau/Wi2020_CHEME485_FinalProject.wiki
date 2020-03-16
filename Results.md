@@ -57,7 +57,7 @@ Table 4.2.3-A below displays the itemized duty requirements and utility stream c
 
 **Table 4.2.3-A Itemized Utilities for Process Components** <br>
 
-<img width="870" alt="Screen Shot 2020-03-11 at 6 39 19 PM" src="https://user-images.githubusercontent.com/58531398/76479011-a10f5600-63c7-11ea-8556-1712c4d3772c.png"> <br>
+<img width="797" alt="Screen Shot 2020-03-15 at 5 45 04 PM" src="https://user-images.githubusercontent.com/58531398/76714542-cad8bd80-66e4-11ea-981f-7a16536c932c.png"> <br>
 
  There are several important assumptions to note:
 * H-701 is fed the O-xylene released in purge stream 16. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency see Appendix A.4. 
