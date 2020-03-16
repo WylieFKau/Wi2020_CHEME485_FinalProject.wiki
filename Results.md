@@ -81,10 +81,28 @@ The equivalent annual operating costs per unit in the plant are shown below in T
 
 # 4.3 Investment Summary <br>
 
-The fixed capital investment, which for our plant is the total grassroots cost, is shown below as $40,000,000 in Table 4.3. For the triple condenser, Unit E-702 a/b/c, the cost was estimated as 15% of all other capital costs, as prescribed by the problem statement. Similarly, the cost of the reactor, Unit V-701 in this table, was estimated as five times the cost of a vessel of the same size. The costs of all other units were calculated in CAPCOST.
+The fixed capital investment, which for our plant is the total grassroots cost, is shown below as **$40,000,000** in Table 4.3. For the triple condenser, Unit E-702 a/b/c, the cost was estimated as 15% of all other capital costs, as prescribed by the problem statement. Similarly, the cost of the reactor, Unit V-701 in this table, was estimated as five times the cost of a vessel of the same size. The costs of all other units were calculated in CAPCOST.
 
 **Table 4.3 - Grassroots Cost Summary** <br>
-![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/GrassrootsCost.png)
+
+Name	| Grassroots Cost
+--- | ---
+C-701	| $14,200,000 
+D-701	| $2,410,000 
+E-701	| $257,000 
+E-702	| $5,226,150 
+E-703	| $260,000 
+E-704	| $296,000 
+E-705	| $167,000 
+E-706	| $104,000 
+H-701	| $3,440,000 
+H-702	| $2,300,000 
+H-703	| $2,080,000 
+T-701	| $156,000 
+T-702	| $113,000 
+V-701 (Reactor)	| $8,400,000 
+V-702	| $658,000 
+**Total**	| **$40,067,150** 
 
 # 4.4 Equipment summary <br>
 
