@@ -3,10 +3,10 @@ This section contains your detailed calculations, computer programs, etc. A spec
 # Table of Contents
 
 ## Appendix A - Calculations
-**A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility**
-**A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility**
-**A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)**
-**A.4 - Calculation: Stream 16 Purge as H-701 Utility**
+### A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
+### A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
+### A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
+### A.4 - Calculation: Stream 16 Purge as H-701 Utility
 
 ## Appendix B - Simulation
 
