@@ -91,5 +91,5 @@ Heating Duty required for Melting the condensed solids
 
 **E-702a/b/c Cooling Duty: 37 GJ/hr**
 
-# A.4 - Calculation: Stream 6 Purge as H-701 Utility
+# A.4 - Calculation: Stream 16 Purge as H-701 Utility
 
