@@ -5,4 +5,4 @@ Nothing new is presented in this section. You should reiterate your important co
 
 # Recommendation
 
-This section includes recommendations for further action and/or further study. If there are few conclusions and recommendations, these two sections can be combined. Avoid recommendations that are “pie in the sky,” like finding a better catalyst.
+After process simulation and economic evaluation, we recommend moving forward with the development of the new, O-xylene based, Phthalic anhydride production plant. After initial investment and plant startup, we are projecting a positive net value only after XXXX years of operation, with a 10-year Net Present Value of 
