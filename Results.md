@@ -234,4 +234,4 @@ Inputting the following data, we created a cash flow diagram in CAPCOST.
 - Assuming the default cost of $1.25 million for land
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
-![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.jpg)
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
