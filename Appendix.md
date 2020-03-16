@@ -101,6 +101,6 @@ From *Nist*, Enthalpy of Combustion is 4552 kJ/mol released.
 
 Actual duty required by H-701: 38 GJ/hr.
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=38\div&space;42*100\%&space;=&space;90\%" target="_blank"><img src="https://latex.codecogs.com/gif.latex?
+<a href="https://www.codecogs.com/eqnedit.php?latex=38\div&space;42*100\%&space;=&space;90\%" target="_blank"><img src="https://latex.codecogs.com/gif.latex?38\div&space;42*100\%&space;=&space;90\%" title="38\div 42*100\% = 90\%" /></a>
 
-Using the O-xylene purge as a fuel gas for H-701 can supply more than the energy required, accounting for reasonable losses in process pipe leaks, etc... which may reduce the amount of fuel gas supplied or the efficiency of heat transfer from the heater to the process stream. 
+__Using the O-xylene purge as a fuel gas for H-701 can supply more than the energy required, accounting for reasonable losses in process pipe leaks, etc... which may reduce the amount of fuel gas supplied or the efficiency of heat transfer from the heater to the process stream.__ 
