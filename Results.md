@@ -70,14 +70,11 @@ __Total Cost of Utilities: $6,000,000/yr__
 
 ## 4.2.4 Personnel and Equipment Costs <br>
 
-The required number of operators and the associated cost of operating labor are calculated below in Figure 4.2.4-A. The assumptions made in these calculations are summarized in the figure. Our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$780,000**.
+The calculations for the required number of operators and the associated cost of operating labor are shown in Appendix A.5. The assumptions made in these calculations include 8000 operating hours per year, 3 weeks of vacation per operator per year, and five 8-hour shifts per operator per week. The calculations show that our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$780,000**.
 
-**Figure 4.2.4-A Calculations for Operating Labor** <br>
-![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/C_OLsummary.png)
+The equivalent annual operating costs per unit in the plant are shown below in Table 4.2.4. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
 
-The equivalent annual operating costs per unit in the plant are shown below in Table 4.2.4-A. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
-
-**Table 4.2.4-A Equivalent Annual Operating Costs per Unit** <br>
+**Table 4.2.4 Equivalent Annual Operating Costs per Unit** <br>
 
 ![EAOC](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC.jpg)
 
