@@ -7,6 +7,7 @@ This section contains your detailed calculations, computer programs, etc. A spec
 ### A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
 ### A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
 ### A.4 - Calculation: Stream 16 Purge as H-701 Utility
+### A.5 - Calculation: Number of operators and cost of operating labor
 
 ## Appendix B - Simulation
 
@@ -114,3 +115,5 @@ Actual duty required by H-701: 38 GJ/hr.
 <a href="https://www.codecogs.com/eqnedit.php?latex=38\div&space;42*100\%&space;=&space;90\%" target="_blank"><img src="https://latex.codecogs.com/gif.latex?38\div&space;42*100\%&space;=&space;90\%" title="38\div 42*100\% = 90\%" /></a>
 
 __Using the O-xylene purge as a fuel gas for H-701 can supply more than the energy required, accounting for reasonable losses in process pipe leaks, etc... which may reduce the amount of fuel gas supplied or the efficiency of heat transfer from the heater to the process stream.__ 
+
+# A.5 - Calculation: Number of operators and cost of operating labor
