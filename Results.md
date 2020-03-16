@@ -234,10 +234,13 @@ Inputting the following data, which is summarized in Figure 4.5-A, we created a 
 - Assuming the default cost of $1.25 million for land
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
+<br>
 **Figure 4.5-A: Cost Component Summary** <br>
+<br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
 **Figure 4.5-B: Cash Flow Diagram** <br>
+<br>
 **Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
-
+<br> <br>
 The net present value of the plant at the end of the 10-year plant life is **$108 million**, as shown in Table 4.5.
