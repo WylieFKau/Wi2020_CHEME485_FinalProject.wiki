@@ -96,4 +96,11 @@ Heating Duty required for Melting the condensed solids
 Flowrate of O-xylene in Stream 16: 9.337 kmol/hr.
 
 From *Nist*, Enthalpy of Combustion is 4552 kJ/mol released. 
- 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=9.337&space;\frac{kmol}{hr}*4552\frac{kJ}{mol}*1000\frac{mol}{kmol}*1E-6\frac{GJ}{kJ}&space;=&space;42.5&space;\frac{GJ}{hr}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?9.337&space;\frac{kmol}{hr}*4552\frac{kJ}{mol}*1000\frac{mol}{kmol}*1E-6\frac{GJ}{kJ}&space;=&space;42.5&space;\frac{GJ}{hr}" title="9.337 \frac{kmol}{hr}*4552\frac{kJ}{mol}*1000\frac{mol}{kmol}*1E-6\frac{GJ}{kJ} = 42.5 \frac{GJ}{hr}" /></a>
+
+Actual duty required by H-701: 38 GJ/hr.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=38\div&space;42*100\%&space;=&space;90\%" target="_blank"><img src="https://latex.codecogs.com/gif.latex?
+
+Using the O-xylene purge as a fuel gas for H-701 can supply more than the energy required, accounting for reasonable losses in process pipe leaks, etc... which may reduce the amount of fuel gas supplied or the efficiency of heat transfer from the heater to the process stream. 
