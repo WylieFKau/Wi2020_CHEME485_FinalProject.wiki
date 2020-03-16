@@ -6,6 +6,6 @@
 ### 3. [Introduction](Introduction)
 ### 4. [Results](Results)
 ### 5. [Discussion](Discussion)
-### 6. [Conclusions & Recommendations](Conclusion & Recommendations)
+### 6. [Conclusions & Recommendation](Conclusion & Recommendation)
 ### 7. [References](References)
 ### 8. [Appendix](Appendix)
