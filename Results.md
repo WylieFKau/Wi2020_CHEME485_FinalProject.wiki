@@ -222,7 +222,7 @@ V = 125.7 m3
 
 # 4.5 Cash Flow Analysis <br>
 
-Inputting the following data, we created a cash flow diagram in CAPCOST.
+Inputting the following data, which is summarized in Figure 4.5-A, we created a cash flow diagram in CAPCOST, shown in Figure 4.5-B.
 - Revenue from sales (Section 4.2.1)
 - Raw material costs (Section 4.2.2)
 - Utility costs (Section 4.2.3)
@@ -234,7 +234,10 @@ Inputting the following data, we created a cash flow diagram in CAPCOST.
 - Assuming the default cost of $1.25 million for land
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
+**Figure 4.5-A: Cost Component Summary** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
+**Figure 4.5-B: Cash Flow Diagram** <br>
+**Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
 
-The net present value of the plant at the end of the 10-year plant life is **$108 million**.
+The net present value of the plant at the end of the 10-year plant life is **$108 million**, as shown in Table 4.5.
