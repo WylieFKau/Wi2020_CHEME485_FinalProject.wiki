@@ -93,3 +93,4 @@ Heating Duty required for Melting the condensed solids
 
 # A.4 - Calculation: Stream 16 Purge as H-701 Utility
 
+Flowrate of O-xylene in Stream 16: 9.337 kmol/hr. 
