@@ -235,3 +235,6 @@ Inputting the following data, we created a cash flow diagram in CAPCOST.
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
+
+The net present value of the plant at the end of the 10-year plant life is **$108 million**.
