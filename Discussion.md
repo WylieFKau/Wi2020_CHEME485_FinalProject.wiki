@@ -22,6 +22,20 @@ The reactions were reorganized to find the rates of appearance of every componen
 
 The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the ODE analysis was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst. The maximum outlet flow rate of optimal temperature of 2.4 atm and 573.15K were determined.
 
+# Process Simulation
+
+To expedite simulation, we split initial efforts into two components: designing the pre-reactor section and the post reactor section. Once designed, combined the two situations (based on identical property/material sets and methods), linking the process at Stream 5 in the PFD. To design the separation processes, we performed a First Level simulation using DTWSU columns and incorporated Aspen simulation design results into the inputs for the rigorous RADFRAC separation unit (Number of Trays, Reflux Ratio, Feed Tray, Reboiler Duty). Once the simulation converged consistently with a RADFRAC Separation Units, we incorporated a recycle stream. This at first proved to be quite challenging, as simulation resulted in an unreasonable buildup of O-xylene within the process, requiring the addition of Purge Stream 16 and re-designing the Separation Units, T-701/702. Once the simulation consistently converged, we performed a bivariate optimization - manipulating the Reactant Feed rates (Streams 1 and 3) with an objective function of minimizing flow rates within the process while maintaining the target Phthalic acid production rate. 
+
+*Reactor: Talk about designing the cross sectional area to meet the flow rate heuristic! Natasha I don't remember where the source for the heuristic was you found.*
+
+__Notes__
+
+* Aspen is not capable of simulating the trio of specialized heat exchanger units specified in the Project description. For simulation purposes, we specified a single heat exchanger which cooled the organics to the desired conditions in Stream 7 and calculated the required heating/cooling duties separately based on fundamental thermodynamic principles (Appendix A.4).
+
+__Shortcuts__
+
+* A single "magic separator" unit was used, per project description, to separate the Dirty Air Stream from condensed organics. The project description specified that the VLE Separator unit was capable of separating 100% of the non-condensibles and 1% of the organics (O-xylene, Phthalic Acid, and Maleic Acid) from the liquid product stream. This exact a separation can only be simulated using a separator unit and specifying exact stream split fractions. 
+
 # Utility Selection and Allocation
 
 A considerable amount of thought went in to minimizing the operating costs for heating/cooling equipment that required a process stream. 
