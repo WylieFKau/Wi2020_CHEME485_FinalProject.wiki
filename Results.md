@@ -42,7 +42,7 @@ Where possible, heat exchangers were used instead of fired heaters to cut down o
 
 # 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue <br>
-The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [citation], and the CEPCI values from 2007 and 2018. The total yearly revenue, shown below in Table 4.2.1, is **$198,883,241**. <br>
+The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [citation], and the CEPCI values from 2007 and 2018. The total yearly revenue, shown below in Table 4.2.1, is **$199,000,000**. <br>
 
 **Table 4.2.1 Cost of Raw Materials and Yearly Revenue from Sales** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Revenue.png)
