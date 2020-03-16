@@ -8,6 +8,7 @@ This section contains your detailed calculations, computer programs, etc. A spec
 ### A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
 ### A.4 - Calculation: Stream 16 Purge as H-701 Utility
 ### A.5 - Calculation: Number of operators and cost of operating labor
+### A.6 - Calculation: Cost of waste treatment
 
 ## Appendix B - Simulation
 
@@ -126,3 +127,15 @@ From *Turton* Eqautions 8.3 and 8.4,
 we can perform the following calculations to find the required number of operators and the total cost of operating labor for our plant.
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/C_OLsummary.png)
+
+# A.6 - Calculation: Cost of waste treatment
+
+The following equation was given in the problem statement to calculate the cost of treating the dirty air stream:
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EqWT.png)
+
+where V_tot is the total volume of the dirty air stream and x_or is the mole fraction of organics in the stream. Since the dirty air stream is assumed to be the only treated waste stream, the cost of waste treatment can then be calculated as follows,
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CalcWT.png)
+
+giving a cost of waste treatment of **$1.14 million**.
