@@ -9,3 +9,7 @@
 5. Turton, R. (2012). Analysis, synthesis, and design of chemical processes. Upper Saddle River, NJ: Prentice Hall.
 
 6. Widell, H. (2013). Industrial-scale biomass combustion plants: Engineering issues and operation. DOI: 10.1533/9780857097439.3.225. 
+
+7. Intratec. Petrochemicals Prices. Retrieved from https://www.intratec.us/products/commodities-prices/petrochemicals-prices
+
+8. Chemical Engineering Plant Cost Index (averaged over year). Retrieved from http://folk.ntnu.no/magnehi/cepci_2011_py.pdf
