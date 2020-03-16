@@ -117,3 +117,12 @@ Actual duty required by H-701: 38 GJ/hr.
 __Using the O-xylene purge as a fuel gas for H-701 can supply more than the energy required, accounting for reasonable losses in process pipe leaks, etc... which may reduce the amount of fuel gas supplied or the efficiency of heat transfer from the heater to the process stream.__ 
 
 # A.5 - Calculation: Number of operators and cost of operating labor
+
+From *Turton* Eqautions 8.3 and 8.4,
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Turton83.png)
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Turton84.png)
+
+we can perform the following calculations to find the required number of operators and the total cost of operating labor for our plant.
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/C_OLsummary.png)
