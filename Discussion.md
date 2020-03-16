@@ -52,5 +52,8 @@ The above justifies the active decisions to eliminate utility costs for H-701, E
 
 # 5.4 Economic Analysis
 
+The cash flow summary in Table 4.5 of the Results section shows that we reach our payback period, the point at which our profit equals our initial investment, during year three of our plant operation, and our cumulative discounted cash flow is positive at the end of year three. At the end of year 10, which our problem statement gives as the lifetime of the plant, the cumulative discounted cash flow, or Net Present Value, of the plant is $108 million. Therefore, our analysis shows that our plant design is highly profitable.
+
 Many assumptions were made in order to perform the cash flow analysis of our process due to lack of specification in the problem statement. The main assumption involved the cost of land where the plant would be built. The default land value in CAPCOST was used for lack of more relevant costing information. However if we were to perform a more rigorous estimation, we would need information on the desired location of the plant, the zones in which it is allowed to build a plant, and the amount of land required. Additionally, the salvage value was estimated using the CAPCOST default of 10% of the fixed capital investment.
 
+The average operator salary was assumed to scale linearly with CEPCI for the sake of calculations, however it is noted in *Turton* [5] that operator salaries tend to increase at a faster rate than other plant costs, so it is likely that our estimate of the cost of operating labor is too low. However, this should not be a concern when considering the profitability of our plant because the scale of the profit is orders of magnitude than the scale of the error in the cost of operating labor.
