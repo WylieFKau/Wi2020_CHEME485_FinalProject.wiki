@@ -42,14 +42,14 @@ Where possible, heat exchangers were used instead of fired heaters to cut down o
 
 # 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue <br>
-The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [citation], and the CEPCI values from 2007 and 2018. The total yearly revenue, shown below in Table 4.2.1, is **$199,000,000**. <br>
+The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. The total yearly revenue, shown below in Table 4.2.1, is **$199,000,000**. <br>
 
 **Table 4.2.1 Cost of Raw Materials and Yearly Revenue from Sales** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Revenue.png)
 
 ## 4.2.2 Raw Material Cost <br>
 
-The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [citation], and the CEPCI values from 2007 and 2018. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$120,000,000**.
+The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$120,000,000**.
 
 ## 4.2.3 Itemized Utilities <br>
 
@@ -70,7 +70,7 @@ __Total Cost of Utilities: $6,000,000/yr__
 
 ## 4.2.4 Personnel and Equipment Costs <br>
 
-The calculations for the required number of operators and the associated cost of operating labor are shown in Appendix A.5. The assumptions made in these calculations include 8000 operating hours per year, 3 weeks of vacation per operator per year, and five 8-hour shifts per operator per week. The calculations show that our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$780,000**.
+The calculations for the required number of operators and the associated cost of operating labor are shown in Appendix A.5. The assumptions made in these calculations include 8000 operating hours per year, 3 weeks of vacation per operator per year, and five 8-hour shifts per operator per week. The calculations show that our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by *Turton* [5] scaled by the CEPCI values in 2010 and 2018 [8]. Our annual cost of operating labor is **$780,000**.
 
 The equivalent annual operating costs per unit in the plant are shown below in Table 4.2.4. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
 
