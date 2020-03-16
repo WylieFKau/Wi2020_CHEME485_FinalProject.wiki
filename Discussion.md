@@ -1,6 +1,6 @@
 Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss non routine or unique computational aspects.
 
-Catalytic Bed Reactor Optimization
+# 5.1 Catalytic Bed Reactor Optimization
 
 The reaction rates for each of the 5 reactions present in the process are shown in Figure 4.1:
 
@@ -10,7 +10,7 @@ The reaction rates for each of the 5 reactions present in the process are shown 
 
 <br>
 
-where reaction 1 is the conversion of o-xylene (OXY) to phthalic anhydride (PA), the desired product, reaction 4 is the conversion of o-xylene to maleic anhydride (MA), a side-product, and reactions 2, 3, and 5 are combustion reactions of PA, OXY, and MA, respectively.
+where reaction 1 is the conversion of o-xylene (OXY) to phthalic anhydride (PA), the desired product, reaction 4 is the conversion of o-xylene to maleic anhydride (MA), a side-product, and reactions 2, 3, and 5 are the combustion reactions of PA, OXY, and MA, respectively.
 
 The reactions were reorganized to find the rates of appearance of every component of the system. The rates of appearance represent the change in component flow rate with respect to mass of catalyst in the reactor. A Python script was used to solve the set of ordinary differential equations (ODEs) comprising these rates, as shown in Figure 4.2:
 
@@ -20,15 +20,17 @@ The reactions were reorganized to find the rates of appearance of every componen
 
 <br>
 
-The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the ODE analysis was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst. The maximum outlet flow rate of optimal temperature of 2.4 atm and 573.15K were determined.
+The flow rates reach a maximum point and plateau when the o-xylene runs out. The rates of change are impacted differently by changes in pressure and temperature - the ODE analysis was repeated for temperatures between 573.15K and 673.15K and pressures between 1 and 3 atm, constraints inherent to the catalyst. The optimal temperature and pressure were determined to be those that maximized PA production: 573.15K and 2.4atm. It is important to note that the above simulation assumes a constant pressure throughout the column. In reality, there exists a pressure drop across the length of a packed bed reactor. The optimal temperature is likely unaffected by the incongruity between the assumption and reality; the temperature-dependent behavior of the kinetics as determined by solving the ODEs stems from the reaction rate constants which have no pressure-dependent behavior. Further discussion of how the pressure drop is accounted for can be found in section 5.2.
 
-# Process Simulation
+The curves in Figure 4.2 above also indicate that the production of both PA and MA increase with catalyst weight at 573.15K and 2.4atm, up to a whopping 5.8 million kg. Targeting that weight is both impractical and economically unfeasible, but we can conclude that any increase in catalyst weight we can provide will increase product flow rate. As a result, we selected a fluidized bed reactor (FBR) over a packed bed reactor. FBRs are ideal for gas-solid reactions like ours because, given identical catalyst pellet sizes, the fluidization provides a greater catalytic surface area on which the reaction can take place [4].
+
+# 5.2 Process Simulation
 
 We used the Soave-Redlich-Kwong (SKR) cubic equation of state for our simulations. This was specified by the problem statement and is a reasonable choice because *According to Aspen, SKR gives reasonable results for all temperatures and pressures and is best for nonpolar or mildly polar mixtures such as hydrocarbons and light gases. This matches up well with the reactions in the phthalic anhydride plant as o-xylene is a hydrocarbon, oxygen is a light gas, phthalic anhydride and maleic anydride are mildly polar, and CO2 is a light gas.* **I can't find that document Chad mentioned, will look tmw and finish this section :)**
 
 To expedite simulation, we split initial efforts into two components: designing the pre-reactor section and the post reactor section. Once designed, we combined the two situations (based on identical property/material sets and methods) by linking the process at Stream 5 in the PFD. To design the separation processes, we performed a First Level simulation using DTWSU columns and incorporated Aspen simulation design results into the inputs for the rigorous RADFRAC separation unit (Number of Trays, Reflux Ratio, Feed Tray, Reboiler Duty). Once the simulation converged consistently with a RADFRAC Separation Units, we incorporated a recycle stream. This at first proved to be quite challenging, as simulation resulted in an unreasonable buildup of O-xylene within the process, requiring the addition of Purge Stream 16 and re-designing the Separation Units, T-701/702. Once the simulation consistently converged, we performed a bivariate optimization - manipulating the Reactant Feed rates (Streams 1 and 3) with an objective function of minimizing flow rates within the process while maintaining the target Phthalic acid production rate. 
 
-The problem statement recommended using an isothermal plug flow reactor with the given catalytic specifications to model the fluidized bed reactor. We used the pressure and temperatures recommended by the catalytic optimization (2.4 atm and 573.15K) and the reaction kinetics were specified as power law according to Fig 4.1. Since bubbling fluidized bed reactors typically operate at velocities of 1-2 m/s (Widell, 2013), we took the volumetric flow in stream 6 and calculated the diameter required to achieve a velocity within that range using the cross-sectional area. The length of the reactor was then optimized by finding the shortest length required to react all but a trace amount of oxygen. This analysis resulted in a 4m diameter, 10m long reactor. 
+The problem statement recommended using an isothermal plug flow reactor with the given catalytic specifications to model the fluidized bed reactor. We used the pressure and temperatures recommended by the catalytic optimization (2.4 atm and 573.15K) and the reaction kinetics were specified as power law according to Fig 4.1. In reality, friction causes a pressure drop across the length of a packed bed reactor. A pressure drop of 1.2atm was selected to ensure the simulation coverged, and the initial pressure was set to be greater than 2.4atm (2.8atm) such that the optimal pressure was achieved in the middle of the column. Since bubbling fluidized bed reactors typically operate at velocities of 1-2 m/s (Widell, 2013), we took the volumetric flow in stream 6 and calculated the diameter required to achieve a velocity within that range using the cross-sectional area. The length of the reactor was then optimized by finding the shortest length required to react all but a trace amount of oxygen. This analysis resulted in a 4m diameter, 10m long reactor.
 
 __Notes__
 
