@@ -49,13 +49,13 @@ The yearly revenue was calculated using the flow rates of the product streams in
 
 ## 4.2.2 Raw Material Cost <br>
 
-The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [citation], and the CEPCI values from 2007 and 2018. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$119,729,806**.
+The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [citation], and the CEPCI values from 2007 and 2018. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$120,000,000**.
 
 ## 4.2.3 Itemized Utilities <br>
 
 Table 4.2.3-A below displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. Cooling duties are displayed as negative numbers in red, while heating duties are displayed as positive numbers in black. Duties for each unit are those simulated by Aspen and scaled by an efficiency for each unit type based on heat exchanger heuristics, except for E-702a/b/c.
 
-__Total Cost of Utilities: $6 million/yr__
+__Total Cost of Utilities: $6,000,000/yr__
 
 **Table 4.2.3-A Itemized Utilities for Process Components** <br>
 
@@ -70,7 +70,7 @@ __Total Cost of Utilities: $6 million/yr__
 
 ## 4.2.4 Personnel and Equipment Costs <br>
 
-The required number of operators and the associated cost of operating labor are calculated below in Figure 4.2.4-A. The assumptions made in these calculations are summarized in the figure. Our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$782,848**.
+The required number of operators and the associated cost of operating labor are calculated below in Figure 4.2.4-A. The assumptions made in these calculations are summarized in the figure. Our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by Turton [citation] scaled by the CEPCI values in 2010 and 2018. Our annual cost of operating labor is **$780,000**.
 
 **Figure 4.2.4-A Calculations for Operating Labor** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/C_OLsummary.png)
@@ -84,7 +84,7 @@ The equivalent annual operating costs per unit in the plant are shown below in T
 
 # 4.3 Investment Summary <br>
 
-The fixed capital investment, which for our plant is the total grassroots cost, is shown below as $40,067,150 in Table 4.3. For the triple condenser, Unit E-702 a/b/c, the cost was estimated as 15% of all other capital costs, as prescribed by the problem statement. Similarly, the cost of the reactor, Unit V-701 in this table, was estimated as five times the cost of a vessel of the same size. The costs of all other units were calculated in CAPCOST.
+The fixed capital investment, which for our plant is the total grassroots cost, is shown below as $40,000,000 in Table 4.3. For the triple condenser, Unit E-702 a/b/c, the cost was estimated as 15% of all other capital costs, as prescribed by the problem statement. Similarly, the cost of the reactor, Unit V-701 in this table, was estimated as five times the cost of a vessel of the same size. The costs of all other units were calculated in CAPCOST.
 
 **Table 4.3 - Grassroots Cost Summary** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/GrassrootsCost.png)
