@@ -55,6 +55,8 @@ The cost of raw materials was calculated using the flow rate of o-xylene in stre
 
 Table 4.2.3-A below displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. Cooling duties are displayed as negative numbers in red, while heating duties are displayed as positive numbers in black. Duties for each unit are those simulated by Aspen and scaled by an efficiency for each unit type based on heat exchanger heuristics, except for E-702a/b/c.
 
+__Total Cost of Utilities: $6 million/yr
+
 **Table 4.2.3-A Itemized Utilities for Process Components** <br>
 
 <img width="797" alt="Screen Shot 2020-03-15 at 5 45 04 PM" src="https://user-images.githubusercontent.com/58531398/76714542-cad8bd80-66e4-11ea-981f-7a16536c932c.png"> <br>
