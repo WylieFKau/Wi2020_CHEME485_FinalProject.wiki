@@ -13,7 +13,7 @@ Dear Dr. Curtis,<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The process is highly profitable, turning a profit in year three. At year 10, the net present value of the process is $108 million. *Did i represent this correctly?* This analysis does not include the revenue in salvaging Unit 700. We recommend salvaging the unit previously devoted to synthesizing phthalic anhydride from naphthalene and adopting the proposed process to meet all phthalic anhydride production needs and win back the trust and business of our clients.
 
-Thank you support throughout this process.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thank you for your support throughout this process.
 
 Sincerely,
 <br>
