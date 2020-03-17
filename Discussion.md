@@ -1,6 +1,6 @@
 # 5.1 Catalytic Bed Reactor Optimization
 
-There are five reactions present in this process as shown in Figure 5.1, three of which are combustion reactions.
+There are five reactions present in this process as shown in Figure 5.1, three of which are combustion reactions [5].
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Reactions.jpg)
 
@@ -15,8 +15,6 @@ The reaction rates for each equation are shown below in Figure 5.2.
 <div align="center">Figure 5.2. The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene.</div>
 
 <br>
-
-where reaction 1 is the conversion of o-xylene (OXY) to phthalic anhydride (PA), the desired product, reaction 4 is the conversion of o-xylene to maleic anhydride (MA), a side-product, and reactions 2, 3, and 5 are the combustion reactions of PA, OXY, and MA, respectively.
 
 The reactions were reorganized to find the rates of appearance of every component of the system. The rates of appearance represent the change in component flow rate with respect to mass of catalyst in the reactor. A Python script was used to solve the set of ordinary differential equations (ODEs) comprising these rates, as shown in Figure 4.2:
 
