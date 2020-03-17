@@ -10,7 +10,7 @@ The process can be split into 5 sections: feed preparation, reaction, separation
 
 ## 4.1.1 Feed Preparation
 
-The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 1% carbon dioxide, and 21% oxygen, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
+The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 21% oxygen, and 1% carbon dioxide, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
 <br>
 <br>
 A ratio controller is used to supply air such that the concentration of o-xylene after the addition of the recycle (4.1.4) never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
