@@ -1,10 +1,14 @@
 # 5.1 Catalytic Bed Reactor Optimization
 
-The reaction rates for each of the 5 reactions present in the process are shown in Figure 4.1:
+There are five reactions present in this process as shown in Figure 5.1, three of which are combustion reactions. The reaction rates for each are shown in Figure 5.2.
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Reactions.jpg)
+
+<div align="center">Figure 5.1. Reactions.
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/PR_components/Figures/ReactionRates.png)
 
-<div align="center">Figure 4.1. The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene.</div>
+<div align="center">Figure 5.2. The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene.</div>
 
 <br>
 
