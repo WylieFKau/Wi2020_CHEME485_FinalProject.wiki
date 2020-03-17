@@ -18,7 +18,7 @@ A ratio controller is used to supply air such that the concentration of o-xylene
 <br>
 
 ## 4.1.2 Reaction
-The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at ##&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not pictured in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process. Additionally, a 1.5atm pressure drop is assumed along the length of the column to account for the friction inherent in a packed column.
+The process utilizes a fluidized bed reactor (R-101) packed with the new catalyst. The reactor is isothermal, operating at 400&deg;C. The constant temperature is maintained using HiTec, a molten salt which we have used successfully for many years. Not pictured in Figure 4.1-A is a recycling process for HiTec which allows for the salt to be completely recycled, and which produces all the steam used in the process. Additionally, a 1.5atm pressure drop is assumed along the length of the column to account for the friction inherent in a packed column.
 <br>
 <br>
 
