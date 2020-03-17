@@ -17,3 +17,4 @@ Thank you support throughout this process.
 
 Sincerely,
 
+![signatures](https://user-images.githubusercontent.com/32883685/76809597-90d0ef80-67a8-11ea-9df6-96bedccdc8fe.png)
