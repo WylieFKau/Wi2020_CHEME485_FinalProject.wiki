@@ -2,6 +2,7 @@
 
 Nothing new is presented in this section. You should reiterate your important conclusions, which may have already been stated in the abstract, the executive summary, and/or the letter of transmittal. Usually these will involve dollars and process modifications. Be concise and clear; avoid lengthy paragraphs. Once again, remember the bottom line!
 
+Utilizing the new catalyst, we designed a plant producing ### metrics tons per year of 99.9% phthalic anhydride, in excess of the target goal of 100 metric tons per year. At the end of the 10-year plant life, the Net Present Value of the plant is $108 million.
 
 # Recommendation
 
