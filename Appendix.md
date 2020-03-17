@@ -9,8 +9,11 @@ This section contains your detailed calculations, computer programs, etc. A spec
 ### A.4 - Calculation: Stream 16 Purge as H-701 Utility
 ### A.5 - Calculation: Number of operators and cost of operating labor
 ### A.6 - Calculation: Cost of waste treatment
+## Appendix B - Process Simulation
+### B.1 - Aspen Flowsheet
+### B.2 - Aspen Results Stream Table 
 
-## Appendix B - Simulation
+## Appendix A - Calculations
 
 # A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
@@ -139,3 +142,14 @@ where V_tot is the total volume of the dirty air stream and x_or is the mole fra
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CalcWT.png)
 
 giving a cost of waste treatment of **$1.14 million**.
+
+# Appendix B - Process Simulation
+
+# B.1 - Aspen Flowsheet
+
+<img width="1181" alt="Screen Shot 2020-03-17 at 10 44 38 AM" src="https://user-images.githubusercontent.com/58531398/76886071-7563f400-683d-11ea-91b2-664c7c404122.png">
+
+# B.2 - Aspen Aspen Results Stream Table 
+
+<img width="1184" alt="Screen Shot 2020-03-17 at 10 46 48 AM" src="https://user-images.githubusercontent.com/58531398/76885566-a8f24e80-683c-11ea-83ed-2258619a2499.png">
+
