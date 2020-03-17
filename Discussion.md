@@ -1,5 +1,3 @@
-Now you go into more detail. This section is for the reader who still wants more information and is willing to read still further. Here you discuss the reasons for making choices and the reasons for discarding alternatives. This is where you discuss any optimization that was done. You might also discuss non routine or unique computational aspects.
-
 # 5.1 Catalytic Bed Reactor Optimization
 
 The reaction rates for each of the 5 reactions present in the process are shown in Figure 4.1:
