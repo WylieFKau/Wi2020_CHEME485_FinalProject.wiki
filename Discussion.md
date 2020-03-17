@@ -36,6 +36,7 @@ __Notes__
 
 * Aspen is not capable of simulating the trio of specialized heat exchanger units specified in the Project description. For simulation purposes, we specified a single heat exchanger which cooled the organics to the desired conditions in Stream 7 and calculated the required heating/cooling duties separately based on fundamental thermodynamic principles (Appendix A.4).
 * We have intentionally included an "overshoot" in the amount of product produced by 20% (120,000 vs. 100,000 tonnes/year target) to account for unforeseeable losses. Both yearly production amounts result in a positive plant Net Present Value after 10 years of operation.
+* All species specified in the project description and included in the simulation had property sets defined in the Aspen Plus V6 software and did not require further property definition. 
 
 __Shortcuts__
 
