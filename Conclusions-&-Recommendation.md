@@ -4,7 +4,7 @@
 
 Utilizing the proposed new catalyst specialized for O-xylene consumption, we have successfully designed a plant producing 120,000 metrics tons per year of 99.9% Phthalic anhydride, in excess of the target goal of 100,000 metric tons per year. 
 
-We have developed a model for reactor sizing based on fundamental principles that guided reactor simulation choices that can be used for future, solid-catalyst based reactor design. We have simulated feed preparation, reaction to form products, and product separation using rigorous simulation methods in an Aspen Plus V.6 Process Simulation with consistent convergence and results in agreement with widely accepted process engineering heuristics. 
+We have developed a model for reactor sizing based on fundamental principles that guided reactor simulation choices that can be used for future, solid-catalyst based reactor design. We have simulated feed preparation, reaction to form products, and product separation using rigorous Level 2 Reactor and Separation simulation methods in an Aspen Plus V.6 process simulation with consistent convergence and results in agreement with widely accepted process engineering heuristics. 
 
 Based on the simulation outputs, we have performed an economic analysis based on the required investments, running operating costs, and revenue generated to provide profitability projections over the plant's operating lifetime. At the end of the 10-year plant life, the Net Present Value of the plant is $108 million.
 
