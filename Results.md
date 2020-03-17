@@ -62,7 +62,7 @@ __Total Cost of Utilities: $6,000,000/yr__
 <img width="797" alt="Screen Shot 2020-03-15 at 5 45 04 PM" src="https://user-images.githubusercontent.com/58531398/76714542-cad8bd80-66e4-11ea-981f-7a16536c932c.png"> <br>
 
  There are several important assumptions to note:
-* H-701 is fed the O-xylene released in purge stream 16. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency see Appendix A.4. 
+* H-701 is fed the O-xylene released in purge stream 16. The energy produced by combusting O-xylene (4552 kJ/mol) is enough to satisfy H-701 requirements with 90% efficiency, see Appendix A.4. 
 * All steam utilities are produced by cooling the HiTec Molten salt used in reactor cooling. For details in calculating the $/GJ for BFW and HiTec cooling streams, see Appendix A.1 and A.2.
 * The $/GJ for the cooling utility of the specialized condenser can be estimated as 3 times the cost of cooling water required to meet the same energy requirements. For details in calculating cooling duty required by the specialized condenser (E-702a/b/c) for desublimation and subsequent melting, see Appendix A.3. 
 * Fired Heaters operate with a 80% thermal transfer efficiency.
