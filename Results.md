@@ -72,12 +72,27 @@ __Total Cost of Utilities: $6,000,000/yr__
 
 The calculations for the required number of operators and the associated cost of operating labor are shown in Appendix A.5. The assumptions made in these calculations include 8000 operating hours per year, 3 weeks of vacation per operator per year, and five 8-hour shifts per operator per week. The calculations show that our plant will require **12 operators**. The average operator salary used in our calculations was the 2010 value given by *Turton* [5] scaled by the CEPCI values in 2010 and 2018 [8]. Our annual cost of operating labor is **$780,000**.
 
-The equivalent annual operating costs per unit in the plant are shown below in Table 4.2.4. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years).The yearly operating costs for each piece of equipment are based on the itemized utilities.  <br>
+The equivalent annual operating costs (EAOC) per unit in the plant are shown below in Table 4.2.4. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years). The yearly operating costs for each piece of equipment are based on the itemized utilities, and their total capital investments from the grassroots costs mentioned in the investment summary (Table 4.3). The EAOC for C-701 includes the cost of the driver, D-701. The calculation is shown in Appendix A.7. <br>
 
-**Table 4.2.4 Equivalent Annual Operating Costs per Unit** <br>
+**Table 4.2.4 Equivalent Annual Operating Costs by Unit** <br>
 
-![EAOC](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC.jpg)
-
+Name	| EAOC [$/yr]
+--- | ---
+C-701	| $6,031,000 
+E-701	| $40,000 
+E-702	| $1,164,000 
+E-703	| $41,000 
+E-704	| $133,000 
+E-705	| $46,000 
+E-706	| $35,000 
+H-701	| $536,000 
+H-702	| $1,287,000 
+H-703	| $777,000 
+T-701	| $24,000 
+T-702	| $18,000 
+R-701	| $1,972,000 
+V-701	| $103,000 
+**Total**	| **$12,207,000** 
 
 # 4.3 Investment Summary <br>
 
@@ -90,7 +105,7 @@ Name	| Grassroots Cost
 C-701	| $14,200,000 
 D-701	| $2,410,000 
 E-701	| $257,000 
-E-702	| $5,226,150 
+E-702	| $5,230,000 
 E-703	| $260,000 
 E-704	| $296,000 
 E-705	| $167,000 
@@ -100,8 +115,8 @@ H-702	| $2,300,000
 H-703	| $2,080,000 
 T-701	| $156,000 
 T-702	| $113,000 
-V-701 (Reactor)	| $8,400,000 
-V-702	| $658,000 
+R-701 (Reactor)	| $8,400,000 
+V-701	| $658,000 
 **Total**	| **$40,067,150** 
 
 # 4.4 Equipment summary <br>
