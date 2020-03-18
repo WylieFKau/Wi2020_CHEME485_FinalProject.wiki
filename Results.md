@@ -237,7 +237,7 @@ V = 125.7 m3
 
 # 4.5 Cash Flow Analysis <br>
 
-Inputting the following data, which is summarized in Figure 4.5-A, we created a cash flow diagram in CAPCOST, shown in Figure 4.2.
+Inputting the following data, which is summarized in Figure 4.2, we created a cash flow diagram in CAPCOST, shown in Figure 4.3. The cash flow breakdown for each year is shown in Table 4.5. The full CAPCOST file can be viewed [here](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CAPCOST_2012_Design_Project_CFD2.xls).
 - Revenue from sales (Section 4.2.1)
 - Raw material costs (Section 4.2.2)
 - Utility costs (Section 4.2.3)
@@ -261,4 +261,4 @@ Inputting the following data, which is summarized in Figure 4.5-A, we created a 
 **Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
 <br> <br>
-The net present value of the plant at the end of the 10-year plant life is **$108 million**, as shown in Table 4.5.
+The cash flow diagram in Figure 4.3 gives the cumulative discounted cash flow on the y-axis and how many years have passed on the x-axis. The cash flow becomes positive by the end of year three, meaning we have offset the initial investment. The net present value of the plant at the end of the 10-year plant life is **$108 million**, as shown in Table 4.5.
