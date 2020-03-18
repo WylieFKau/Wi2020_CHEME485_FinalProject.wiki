@@ -250,11 +250,14 @@ Inputting the following data, which is summarized in Figure 4.5-A, we created a 
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
 <br>
+
 <div align="center"><b>Figure 4.2:</b> Cost Component Summary</div> <br>
 <br>
+
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
 <div align="center"><b>Figure 4.3:</b> Cash Flow Diagram</div> <br>
 <br>
+
 **Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
 <br> <br>
