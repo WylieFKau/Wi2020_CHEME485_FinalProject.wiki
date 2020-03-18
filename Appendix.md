@@ -143,7 +143,7 @@ where V_tot is the total volume of the dirty air stream and x_or is the mole fra
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CalcWT.png)
 
-giving a cost of waste treatment of **$1.14 million**.
+giving a cost of waste treatment of **$1.14 million**. This calculation assumes that, due to the relatively low temperature and pressure of the air stream, the ideal gas law can be applied to calculate the volumetric flow rate of the stream.
 
 # Appendix B - Process Simulation
 
