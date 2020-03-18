@@ -8,11 +8,11 @@ There are five reactions present in this process as shown in Figure 5.1, three o
 
 <br>
 
-The reaction rates for each equation are shown below in Figure 5.2.
+The reaction rates for each equation are shown below in Figure 5.2 [5].
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/PR_components/Figures/ReactionRates.png)
 
-<div align="center">Figure 5.2. The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene.</div>
+<div align="center"><b>Figure 5.2:</b> The reaction rates for the formation of phthalic anhydride and maleic anhydride, as well as the combustion of PA, MA and o-xylene.</div>
 
 <br>
 
