@@ -25,7 +25,7 @@ The process utilizes a fluidized bed reactor (R-101) packed with the new catalys
 ## 4.1.3 Separation
 The output stream from the reactor is fed directly into a set of three condensers. All three condensers are operating simultaneously, one in each of three modes: desublimation, melting, and standby. The condenser cycles through the three modes as such:
 1. During desublimation, a low temperature oil is used to selectively deposit the organic components of the gas stream in solid form on the heat transfer surface. When the heat transfer surface is completely covered by the solid buildup, the gas is rerouted to the condenser on standby.
-2. Next, a high temperature oil is used to melt the solid deposit
+2. Next, a high temperature oil is used to melt the solid deposit.
 3. After melting, the condenser waits on standby until the gas is once more rerouted to it for desublimation.
 <br>
 CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701.
