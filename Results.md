@@ -31,14 +31,14 @@ The output stream from the reactor is fed directly into a set of three condenser
 CONDENSEX, the supplier of the condensers, assures us that 99% of the organics will be removed from the gaseous stream during desublimation and all of the light gases (nitrogen, water, and carbon dioxide) remain gaseous. The dirty air that includes the remaining 1% of the organics is separated from the liquid organic stream in a vapor/liquid separation vessel, V-701. A level controller manipulates the flowrate of the liquid organic stream (Stream 9) to maintain the liquid level in V-701.
 <br>
 <br>
-The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams: <br> <br>
+The organic stream is heated in E-703, a heat exchanger using medium pressure steam, before being fed to a series of distillation columns. The first column, T-701, separates the lightest component, o-xylene. 5% of the o-xylene rich distillate coming off the top of the column in stream 15 is purged and sent to fired heater H-701 to be combusted as a fuel source, and the rest is recycled. The bottoms product of the first column is cooled using boiler feed water in heat exchanger E-705 before being fed into the second column, T-702. The last column produces our two product streams: <br> <br>
 <div align="center">Stream 13 - 20,000 metric tons per year of 95% pure maleic anhydride</div>
 <div align="center">Stream 14 - 120,000 metric tons per year of 99% pure phthalic anhydride</div> <br>
 
 ## 4.1.4 Recycle and Environmental Control
 
 200,000 tons per year of o-xylene is recycled (Stream 17) instead of being disposed of. The 5% purge is completely combusted in fired heater H-701. The dirty air stream (Stream 8) is treated as a waste stream instead of being released into the environment. <br> <br>
-Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperatures required for reboiling organic rich liquids. 
+Where possible, heat exchangers were used instead of fired heaters to cut down on fuel costs and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperatures required for maintaining the desired column temperatures. 
 
 # 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue <br>
@@ -49,7 +49,7 @@ The yearly revenue was calculated using the flow rates of the product streams in
 
 ## 4.2.2 Raw Material Cost <br>
 
-The cost of raw materials was calculated using the flow rate of o-xylene in stream 3 in the above process flow diagram, the cost in 2007 of o-xylene from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. There was assumed to be no cost associated with the inlet air stream. The cost of raw materials, shown above in Table 4.2.1, is **$120,000,000**.
+The cost of raw materials was calculated using the flow rate of the o-xylene feed (Figure 4.1, Stream 3), the cost in 2007 of o-xylene from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. There was assumed to be no cost associated with the inlet air stream. The annual cost of raw materials, shown above in Table 4.2.1, is **$120,000,000**.
 
 ## 4.2.3 Itemized Utilities <br>
 
