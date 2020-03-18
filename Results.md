@@ -42,9 +42,9 @@ Where possible, heat exchangers were used instead of fired heaters to cut down o
 
 # 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue <br>
-The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. The total yearly revenue, shown below in Table 4.2.1, is **$199,000,000**. <br>
+The yearly revenue was calculated using the flow rates of the product streams in the above process flow diagram, the cost in 2007 of phthalic anhydride and maleic anhydride from Intratec [7], and the CEPCI values from 2007 and 2018 [8]. The total yearly revenue, shown below in Table 4.1, is **$199,000,000**. <br>
 
-**Table 4.2.1 Cost of Raw Materials and Yearly Revenue from Sales** <br>
+**Table 4.1 Cost of Raw Materials and Yearly Revenue from Sales** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Revenue.png)
 
 ## 4.2.2 Raw Material Cost <br>
@@ -53,11 +53,11 @@ The cost of raw materials was calculated using the flow rate of o-xylene in stre
 
 ## 4.2.3 Itemized Utilities <br>
 
-Table 4.2.3-A below displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. Cooling duties are displayed as negative numbers in red, while heating duties are displayed as positive numbers in black. Duties for each unit are those simulated by Aspen and scaled by an efficiency for each unit type based on heat exchanger heuristics, except for E-702a/b/c.
+Table 4.2 below displays the itemized duty requirements and utility stream costs involved in calculating yearly itemized utility costs. Cooling duties are displayed as negative numbers in red, while heating duties are displayed as positive numbers in black. Duties for each unit are those simulated by Aspen and scaled by an efficiency for each unit type based on heat exchanger heuristics, except for E-702a/b/c.
 
 __Total Cost of Utilities: $6,000,000/yr__
 
-**Table 4.2.3-A Itemized Utilities for Process Components** <br>
+**Table 4.2 Itemized Utilities for Process Components** <br>
 
 <img width="797" alt="Screen Shot 2020-03-15 at 5 45 04 PM" src="https://user-images.githubusercontent.com/58531398/76714542-cad8bd80-66e4-11ea-981f-7a16536c932c.png"> <br>
 
@@ -74,7 +74,7 @@ The calculations for the required number of operators and the associated cost of
 
 The equivalent annual operating costs (EAOC) per unit in the plant are shown below in Table 4.2.4. This calculation assumes that the after-tax internal hurdle rate is 9%, and that each piece of equipment has a lifetime equal to that of the plant (10 years). The yearly operating costs for each piece of equipment are based on the itemized utilities, and their total capital investments from the grassroots costs mentioned in the investment summary (Table 4.3). The EAOC for C-701 includes the cost of the driver, D-701. The calculation is shown in Appendix A.7. <br>
 
-**Table 4.2.4 Equivalent Annual Operating Costs by Unit** <br>
+**Table 4.3 Equivalent Annual Operating Costs by Unit** <br>
 
 Name	| EAOC [$/yr]
 --- | ---
@@ -98,7 +98,7 @@ V-701	| $103,000
 
 The fixed capital investment, which for our plant is the total grassroots cost, is shown below as **$40,000,000** in Table 4.3. For the triple condenser, Unit E-702 a/b/c, the cost was estimated as 15% of all other capital costs, as prescribed by the problem statement. Similarly, the cost of the reactor, Unit V-701 in this table, was estimated as five times the cost of a vessel of the same size. The costs of all other units were calculated in CAPCOST.
 
-**Table 4.3 - Grassroots Cost Summary** <br>
+**Table 4.4 - Grassroots Cost Summary** <br>
 
 Name	| Grassroots Cost
 --- | ---
@@ -237,7 +237,7 @@ V = 125.7 m3
 
 # 4.5 Cash Flow Analysis <br>
 
-Inputting the following data, which is summarized in Figure 4.5-A, we created a cash flow diagram in CAPCOST, shown in Figure 4.5-B.
+Inputting the following data, which is summarized in Figure 4.5-A, we created a cash flow diagram in CAPCOST, shown in Figure 4.2.
 - Revenue from sales (Section 4.2.1)
 - Raw material costs (Section 4.2.2)
 - Utility costs (Section 4.2.3)
@@ -250,10 +250,10 @@ Inputting the following data, which is summarized in Figure 4.5-A, we created a 
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
 <br>
-**Figure 4.5-A: Cost Component Summary** <br>
+**Figure 4.2: Cost Component Summary** <br>
 <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
-**Figure 4.5-B: Cash Flow Diagram** <br>
+**Figure 4.3: Cash Flow Diagram** <br>
 <br>
 **Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
