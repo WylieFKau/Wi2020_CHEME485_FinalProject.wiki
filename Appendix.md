@@ -13,7 +13,7 @@
 
 # Appendix A - Calculations
 
-## A.1 - Calculating Boiler Feed Water (BFW) $/GJ when used as a cooling utility
+## A.1 - Calculation: Boiler Feed Water (BFW) $/GJ when used as a cooling utility
 
 *Assume that BFW used for cooling is vaporized when brought into contact with the relevant heat transfer surface in the heat exchanger. Therefore, the only energy transfer is used for vaporization of the BFW.* 
 
@@ -22,7 +22,7 @@ From *NIST* water at 115 C has an enthalpy of vaporization of 40.65 kJ/mol.
 
 <img src="https://latex.codecogs.com/gif.latex?BFW&space;\frac{\$}{GJ}&space;=&space;2.45&space;\frac{\$}{tonne}&space;/(40.65\frac{kJ}{mol}\div&space;18\frac{g}{mol}*1E-06\frac{GJ}{kJ}&space;*&space;1E06&space;\frac{g}{tonne})&space;=&space;1.08&space;\frac{\$}{GJ}" title="BFW \frac{\$}{GJ} = 2.45 \frac{\$}{tonne} /(40.65\frac{kJ}{mol}\div 18\frac{g}{mol}*1E-06\frac{GJ}{kJ} * 1E06 \frac{g}{tonne}) = 1.08 \frac{\$}{GJ}" />
 
-## A.2 - Calculating HiTec Molten Salt $/GJ when used as a cooling utility
+## A.2 - Calculation: HiTec Molten Salt $/GJ when used as a cooling utility
 
 Thermodynamic and physical properties of HiTec from source [2].
 Price of HiTec from source [3].
@@ -51,7 +51,7 @@ Cost per GJ:<br>
 
 <img src="https://latex.codecogs.com/gif.latex?\frac{647745.52&space;\frac{\$}{yr}}{2764444.44&space;\frac{GJ}{yr}}&space;=&space;0.23&space;\frac{\$}{GJ}" title="\frac{647745.52 \frac{\$}{yr}}{2764444.44 \frac{GJ}{yr}} = 0.23 \frac{\$}{GJ}" /><br>
 
-## A.3 - Calculating the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
+## A.3 - Calculation: the Heating/Cooling duty required by the specialized 3 phase condenser unit (E-702a/b/c)
 
 *Assume that the cooling duty is defined by the requirements of the desublimation of organic components and cooling of the gaseous non-organics in Stream 6 to the conditions of Stream 7. Assume that the heating duty required in melting the solid organics is dictated by the enthalpy of fusion for each component.*
 
