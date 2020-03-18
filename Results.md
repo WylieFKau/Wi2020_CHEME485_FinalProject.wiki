@@ -4,7 +4,7 @@ The process flow diagram (PFD) is displayed in Figure 4.1 below.
 
 ![PFD](https://user-images.githubusercontent.com/32883685/76558462-96ea6780-645a-11ea-844c-b43d590fd193.png)
 ![Stream_Tables](https://user-images.githubusercontent.com/32883685/76558492-a2d62980-645a-11ea-9b5a-23eae9f1b25a.PNG)
-<div align="center"><b>Figure 4.1</b> The entire process from o-xylene and air feed to phthalic anhydride and maleic anhydride process is detailed. The PFD includes all equipment, controls and raw materials necessary, as well as a detailed tabulation of each stream. </div> <br>
+<div align="center"><b>Figure 4.1:</b> The entire process from o-xylene and air feed to phthalic anhydride and maleic anhydride process is detailed. The PFD includes all equipment, controls and raw materials necessary, as well as a detailed tabulation of each stream. </div> <br>
 
 The proposed process can be split into 5 sections: feed preparation, reaction, separations, recycle, and environmental controls.
 
@@ -250,10 +250,10 @@ Inputting the following data, which is summarized in Figure 4.5-A, we created a 
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
 <br>
-**Figure 4.2: Cost Component Summary** <br>
+<div align="center"><b>Figure 4.2:</b> Cost Component Summary</div> <br>
 <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CFD.png)
-**Figure 4.3: Cash Flow Diagram** <br>
+<div align="center"><b>Figure 4.3:</b> Cash Flow Diagram</div> <br>
 <br>
 **Table 4.5: Cash Flow Summary by year** <br>
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CashFlowSummary.png)
