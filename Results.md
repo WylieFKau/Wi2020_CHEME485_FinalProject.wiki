@@ -10,7 +10,7 @@ The proposed process can be split into 5 sections: feed preparation, reaction, s
 
 ## 4.1.1 Feed Preparation
 
-The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 21% oxygen, and 1% carbon dioxide, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16). O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
+The feed to the process has two components: air and o-xylene. Air, assumed to be 78% nitrogen, 21% oxygen, and 1% carbon dioxide, enters in stream 1 at room temperature (25&deg;C) and atmospheric pressure (1atm). The air is heated in fired heater H-701, which combusts the o-xylene purge (Stream 16) as a fuel source. O-xylene enters in steam 3 in pure liquid form at 100&deg;C and 1.1 bar. The reaction takes place in the gas phase, so the o-xylene feed is vaporized in heat-exchanger E-701, using medium pressure steam. The two components are combined and then fed to compressor C-701. The outlet stream from the compressor, now at 2.8 atm, is fed directly into the reactor.
 <br>
 <br>
 A ratio controller is used to supply air such that the concentration of o-xylene after the addition of the recycle (4.1.4) never drops below the upper flammability limit (6 mol%) and never exceeds the 10 mol% limit imposed by the catalyst in the reactor. 
@@ -38,7 +38,7 @@ The organic stream is heated in E-703, a heat exchanger using medium pressure st
 ## 4.1.4 Recycle and Environmental Control
 
 200,000 tons per year of o-xylene is recycled (Stream 17) instead of being disposed of. The 5% purge is completely combusted in fired heater H-701. The dirty air stream (Stream 8) is treated as a waste stream instead of being released into the environment. <br> <br>
-Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperature. 
+Where possible, heat exchangers were used instead of fired heaters to cut down on cost of fuel and emissions (E-701 and E-703). Fired heater H-702 and H-703 were necessary for the operation of the two distillation columns as even high pressure steam was not sufficient to maintain the elevated temperatures required for reboiling organic rich liquids. 
 
 # 4.2 Manufacturing cost summary
 ## 4.2.1 Revenue <br>
