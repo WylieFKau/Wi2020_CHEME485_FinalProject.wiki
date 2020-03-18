@@ -10,6 +10,10 @@
 ## Appendix B - Process Simulation
 ### B.1 - Aspen Flowsheet
 ### B.2 - Aspen Results Stream Table 
+<br>
+<br>
+
+***
 
 # Appendix A - Calculations
 
