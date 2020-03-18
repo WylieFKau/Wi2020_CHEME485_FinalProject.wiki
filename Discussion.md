@@ -4,7 +4,7 @@ There are five reactions present in this process as shown in Figure 5.1, three o
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Reactions.jpg)
 
-<div align="center">Figure 5.1. Reactions for the formation of phthalic anhydride (1) and maleic anhydride (4) from o-xylene, as well as the combunstion of PA (2), o-xylene (3), and MA (5).</div>
+<div align="center"><b>Figure 5.1:</b> Reactions for the formation of phthalic anhydride (1) and maleic anhydride (4) from o-xylene, as well as the combunstion of PA (2), o-xylene (3), and MA (5).</div>
 
 <br>
 
