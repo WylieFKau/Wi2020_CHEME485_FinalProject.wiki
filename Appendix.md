@@ -161,6 +161,14 @@ The problem statement specified that the after-tax internal hurdle rate, *i*, is
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC_calc.jpg)
 
+# A.8 - Velocity through the reactor
+
+The velocity of the gas traveling through the reactor is calculated by dividing the volumetric flow in Stream 7 (Fig. 4.1) flowing into the reactor by the cross-sectional area of the reactor. <br>
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/Velocity.jpg)
+
+Bubbling fluidized bed reactors typically operate at velocities of 1-2 m/s [6]. <br> 
+
 # Appendix B - Process Simulation
 
 The final process simulation can be found in our repository at "FR_Components/O_xylene_plant_v5_final.apw". All results displayed below were produced with the above simulation file.
