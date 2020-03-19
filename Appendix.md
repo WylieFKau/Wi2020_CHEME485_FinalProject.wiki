@@ -149,13 +149,17 @@ giving a cost of waste treatment of **$1.14 million**. This calculation assumes 
 
 ## A.7 - Calculation: Equivilent annual operating cost
 
-From *Turton*, the equation that calculation the EAOC is Equation 10.3, shown below. <br>
+From *Turton*, the equation that calculation the EAOC is Equation 10.3, shown below: <br>
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC_eqn.jpg)
 
-Where (A/P,i,neq) is from Equation 9.13. <br>
+where (A/P,i,neq) is from Equation 9.13: <br>
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CapitalRecoveryFactor.jpg)
+
+The problem statement specified that the after-tax internal hurdle rate, *i*, is 9%, and that each piece of equipment has a lifetime equal to that of the plant (*neq* = 10 years). The yearly operating costs, *YOC*, are based on the itemized utilities found in Table 4.2, and their total capital investments from the grassroots costs in Table 4.3. The EAOC for C-701 includes the cost of the driver, D-701. The excel sheet calculation, which can be found [here](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/Economics/EAOC.xlsx) , is shown below: <br>
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC_calc.jpg)
 
 # Appendix B - Process Simulation
 
