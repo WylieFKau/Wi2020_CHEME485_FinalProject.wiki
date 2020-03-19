@@ -7,6 +7,8 @@
 ### A.4 - Calculation: Stream 16 Purge as H-701 Utility
 ### A.5 - Calculation: Number of operators and cost of operating labor
 ### A.6 - Calculation: Cost of waste treatment
+### A.7 - Calculation: Equivilent annual operating cost
+### A.8 - Calculation: Velocity through the reactor
 ## Appendix B - Process Simulation
 ### B.1 - Aspen Flowsheet
 ### B.2 - Aspen Results Stream Table 
@@ -144,6 +146,16 @@ where V_tot is the total volume of the dirty air stream and x_or is the mole fra
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CalcWT.png)
 
 giving a cost of waste treatment of **$1.14 million**. This calculation assumes that, due to the relatively low temperature and pressure of the air stream, the ideal gas law can be applied to calculate the volumetric flow rate of the stream.
+
+## A.7 - Calculation: Equivilent annual operating cost
+
+From *Turton*, the equation that calculation the EAOC is Equation 10.3, shown below. <br>
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/EAOC_eqn.jpg)
+
+Where (A/P,i,neq) is from Equation 9.13. <br>
+
+![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CapitalRecoveryFactor.jpg)
 
 # Appendix B - Process Simulation
 
