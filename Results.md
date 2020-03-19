@@ -242,15 +242,15 @@ Figure 4.2 shows a summary of the data inputted into the CAPCOST sheet in order 
 <br>
 
 The assumptions and sources for each specification are as following: 
-- Revenue from sales (Section 4.2.1)
-- Raw material costs (Section 4.2.2)
-- Utility costs (Section 4.2.3)
-- Cost of waste treatment (Appendix A.6)
-- Cost of operating labor (Section 4.2.4)
-- FCIL (Grassroots cost from Section 4.3)
-- The taxation (35%) and annual interest (9%) rates given by the problem statement
-- Using default functions of other inputs for salvage value and working capital
-- Assuming the default cost of $1.25 million for land
+- Revenue from sales - Section 4.2.1
+- Raw material costs - Section 4.2.2
+- Utility costs - Section 4.2.3
+- Cost of waste treatment - Appendix A.6
+- Cost of operating labor - Section 4.2.4
+- FCIL - Grassroots cost from Section 4.3
+- The taxation (35%) and annual interest (9%) rates - problem statement
+- Salvage value and working capital - CAPCOST default functions
+- Land cost - CAPCOST default ($1.25 million)
 
 ![](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/COMsummary.png)
 <br>
