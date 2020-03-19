@@ -237,7 +237,11 @@ V = 125.7 m3
 
 # 4.5 Cash Flow Analysis <br>
 
-Inputting the following data, which is summarized in Figure 4.2, we created a cash flow diagram in CAPCOST, shown in Figure 4.3. The cash flow breakdown for each year is shown in Table 4.5. The full CAPCOST file can be viewed [here](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CAPCOST_2012_Design_Project_CFD2.xls).
+Figure 4.2 shows a summary of the data inputted into the CAPCOST sheet in order to create the cash flow diagram shown in Figure 4.3. The cash flow breakdown for each year is shown in Table 4.5. The full CAPCOST file can be viewed [here](https://github.com/WylieFKau/Wi2020_CHEME485_FinalProject/blob/master/FR_components/CAPCOST_2012_Design_Project_CFD2.xls).
+
+<br>
+
+The assumptions and sources for each specification are as following: 
 - Revenue from sales (Section 4.2.1)
 - Raw material costs (Section 4.2.2)
 - Utility costs (Section 4.2.3)
